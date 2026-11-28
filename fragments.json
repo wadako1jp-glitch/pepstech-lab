@@ -1,47 +1,40 @@
 {
- "generated_at": "2026-11-28T22:05:00+09:00",
+ "generated_at": "2026-11-29T05:58:03+09:00",
  "items": [
   {
-   "tag": "天気",
-   "title": "東京 きょう",
-   "body": "雨。最高18.0℃ / 最低7.4℃。いまは15.0℃。",
-   "src": "open-meteo.com",
-   "url": "https://open-meteo.com/"
+   "tag": "WIKI",
+   "title": "OTR-21 トーチカ",
+   "body": "OTR-21 トーチカ は、ソビエト連邦軍の自走式戦術弾道ミサイルシステムである。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/OTR-21_%E3%83%88%E3%83%BC%E3%83%81%E3%82%AB"
   },
   {
    "tag": "HN",
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Vict…",
-   "body": "14ポイント / コメント5件。",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3…",
+   "body": "566ポイント / コメント197件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50676752"
+   "url": "https://news.ycombinator.com/item?id=50672565"
+  },
+  {
+   "tag": "HN",
+   "title": "Audible removes download option for purchased audiobooks",
+   "body": "804ポイント / コメント349件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50676723"
+  },
+  {
+   "tag": "HN",
+   "title": "Rødhals Man: a life at the end of the Mesolithic world",
+   "body": "7ポイント / コメント0件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50647801"
   },
   {
    "tag": "WIKI",
-   "title": "A・J・ブラウン",
-   "body": "アーサー・ジュアン・ブラウン は、アメリカ合衆国ミシシッピ州スタークビル出身のプロアメリカンフットボール選手。NFLのニューイングランド・ペイトリオッツに所属している。ポジションはワ…",
+   "title": "川本泰三",
+   "body": "川本 泰三 は、愛知県瀬戸市出身のサッカー選手、サッカー指導者、実業家。ポジションはフォワード。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/A%E3%83%BBJ%E3%83%BB%E3%83%96%E3%83%A9%E3%82%A6%E3%83%B3"
-  },
-  {
-   "tag": "WIKI",
-   "title": "泣きたい私は猫をかぶる",
-   "body": "『泣きたい私は猫をかぶる』（なきたいわたしはねこをかぶる）は、スタジオコロリド制作による日本の長編アニメーション映画。2020年6月18日16時よりNetflixにて全世界独占配信さ…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B3%A3%E3%81%8D%E3%81%9F%E3%81%84%E7%A7%81%E3%81%AF%E7%8C%AB%E3%82%92%E3%81%8B%E3%81%B6%E3%82%8B"
-  },
-  {
-   "tag": "HN",
-   "title": "Citroën Hydraulic System",
-   "body": "219ポイント / コメント71件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50662313"
-  },
-  {
-   "tag": "HN",
-   "title": "Swapping Jolt's sorted collections to a B+tree",
-   "body": "6ポイント / コメント1件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50628391"
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9C%AC%E6%B3%B0%E4%B8%89"
   }
  ]
 }
