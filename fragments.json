@@ -1,40 +1,47 @@
 {
- "generated_at": "2026-11-29T11:08:19+09:00",
+ "generated_at": "2026-11-29T19:29:40+09:00",
  "items": [
   {
+   "tag": "HN",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "body": "843ポイント / コメント342件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50678901"
+  },
+  {
+   "tag": "HN",
+   "title": "Attention Kmart shoppers – music played over the store PA",
+   "body": "299ポイント / コメント78件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50684400"
+  },
+  {
+   "tag": "HN",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "body": "434ポイント / コメント238件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50681509"
+  },
+  {
    "tag": "WIKI",
-   "title": "京成建設",
-   "body": "京成建設株式会社（けいせいけんせつ）は、千葉県船橋市に本社を置く京成グループの建設会社。",
+   "title": "フアン・マルティン・デル・ポトロ",
+   "body": "フアン・マルティン・デル・ポトロ は、アルゼンチン・タンディル出身の元男子プロテニス選手。イタリア系アルゼンチン人。ATPランキング自己最高位はシングルス3位、ダブルス105位。これ…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E6%88%90%E5%BB%BA%E8%A8%AD"
-  },
-  {
-   "tag": "HN",
-   "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-   "body": "20ポイント / コメント1件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50659844"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%9E%E3%83%AB%E3%83%86%E3%82%A3%E3%83%B3%E3%83%BB%E3%83%87%E3%83%AB%E3%83%BB%E3%83%9D%E3%83%88%E3%83%AD"
   },
   {
    "tag": "WIKI",
-   "title": "S/2004 S 6",
-   "body": "S/2004 S 6は、F環に非常に近い位置にある土星の衛星の一つである。ただし、核を持った本当の衛星なのか、軌道を回るただの一時的な塵の塊なのかはまだ良く分かっていない。",
+   "title": "藤麿",
+   "body": "藤麿 とは、江戸時代の浮世絵師。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/S%2F2004_S_6"
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E9%BA%BF"
   },
   {
-   "tag": "HN",
-   "title": "The importance of understanding what the fuck is going on",
-   "body": "83ポイント / コメント36件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50682381"
-  },
-  {
-   "tag": "HN",
-   "title": "Physics Breakthrough Simulator",
-   "body": "162ポイント / コメント60件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50678273"
+   "tag": "天気",
+   "title": "東京 きょう",
+   "body": "薄曇り。最高13.3℃ / 最低6.3℃。いまは8.1℃。",
+   "src": "open-meteo.com",
+   "url": "https://open-meteo.com/"
   }
  ]
 }
