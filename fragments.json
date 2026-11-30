@@ -1,47 +1,40 @@
 {
- "generated_at": "2026-11-30T10:56:41+09:00",
+ "generated_at": "2026-11-30T20:42:17+09:00",
  "items": [
   {
-   "tag": "天気",
-   "title": "東京 きょう",
-   "body": "晴れ。最高13.5℃ / 最低4.0℃。いまは10.0℃。",
-   "src": "open-meteo.com",
-   "url": "https://open-meteo.com/"
+   "tag": "WIKI",
+   "title": "漁川",
+   "body": "漁川（いざりがわ）は、北海道恵庭市を流れる石狩川水系千歳川支流の一級河川である。流路はすべて恵庭市に属する。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%BC%81%E5%B7%9D"
   },
   {
    "tag": "HN",
-   "title": "How to Brew Solar Powered Coffee",
-   "body": "12ポイント / コメント5件。",
+   "title": "Cloth Simulation with XBPD",
+   "body": "11ポイント / コメント1件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50669096"
-  },
-  {
-   "tag": "HN",
-   "title": "Porting Old Llamasoft Games to iOS",
-   "body": "15ポイント / コメント1件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50693631"
+   "url": "https://news.ycombinator.com/item?id=50670668"
   },
   {
    "tag": "WIKI",
-   "title": "真了寺",
-   "body": "真了寺（しんりょうじ）は、品川区にある日蓮宗の寺院。山号は光照山。旧本山は品川天妙国寺（顕本法華宗）。什師法縁。",
+   "title": "二見浦",
+   "body": "二見浦（ふたみがうら）は、三重県伊勢市二見町の今一色から立石崎に至る海岸。立石崎から神前岬までの海岸（神前海岸）もその一部とされることがある。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E4%BA%86%E5%AF%BA"
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%A6%8B%E6%B5%A6"
   },
   {
    "tag": "HN",
-   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-   "body": "18ポイント / コメント1件。",
+   "title": "Banned from Google?",
+   "body": "636ポイント / コメント319件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50694304"
+   "url": "https://news.ycombinator.com/item?id=50693315"
   },
   {
-   "tag": "WIKI",
-   "title": "鈴木直道",
-   "body": "鈴木 直道 は、日本の政治家。北海道知事（第19代・20代）。無所属。2011年4月24日から2019年2月28日までの2期8年、夕張市長（第18代・19代）を務めた。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E6%9C%A8%E7%9B%B4%E9%81%93"
+   "tag": "HN",
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programmi…",
+   "body": "236ポイント / コメント74件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50689903"
   }
  ]
 }
