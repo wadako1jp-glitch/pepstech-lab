@@ -1,40 +1,47 @@
 {
- "generated_at": "2026-11-30T20:42:17+09:00",
+ "generated_at": "2026-12-01T11:16:57+09:00",
  "items": [
   {
-   "tag": "WIKI",
-   "title": "漁川",
-   "body": "漁川（いざりがわ）は、北海道恵庭市を流れる石狩川水系千歳川支流の一級河川である。流路はすべて恵庭市に属する。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%BC%81%E5%B7%9D"
-  },
-  {
    "tag": "HN",
-   "title": "Cloth Simulation with XBPD",
-   "body": "11ポイント / コメント1件。",
+   "title": "Behringer shuts down its German development center after 37 Years",
+   "body": "221ポイント / コメント137件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50670668"
+   "url": "https://news.ycombinator.com/item?id=50705876"
   },
   {
    "tag": "WIKI",
-   "title": "二見浦",
-   "body": "二見浦（ふたみがうら）は、三重県伊勢市二見町の今一色から立石崎に至る海岸。立石崎から神前岬までの海岸（神前海岸）もその一部とされることがある。",
+   "title": "北部信用組合",
+   "body": "北部信用組合（ほくぶしんようくみあい）は、かつて東京都台東区に本店を置いていた信用組合である。2015年12月14日、港区に本店を置く大東京信用組合と対等合併した。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%A6%8B%E6%B5%A6"
+   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%83%A8%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88"
   },
   {
    "tag": "HN",
-   "title": "Banned from Google?",
-   "body": "636ポイント / コメント319件。",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "body": "521ポイント / コメント710件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50693315"
+   "url": "https://news.ycombinator.com/item?id=50701252"
   },
   {
    "tag": "HN",
-   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programmi…",
-   "body": "236ポイント / コメント74件。",
+   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos …",
+   "body": "142ポイント / コメント56件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50689903"
+   "url": "https://news.ycombinator.com/item?id=50701430"
+  },
+  {
+   "tag": "天気",
+   "title": "東京 きょう",
+   "body": "快晴。最高18.9℃ / 最低4.6℃。いまは14.3℃。",
+   "src": "open-meteo.com",
+   "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "WIKI",
+   "title": "ロイ・E・ディズニー",
+   "body": "ロイ・エドワード・ディズニー は、アメリカ合衆国カリフォルニア州ロサンゼルス出身の映画プロデューサー、実業家。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A4%E3%83%BBE%E3%83%BB%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC"
   }
  ]
 }
