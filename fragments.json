@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-01T11:16:57+09:00",
+ "generated_at": "2026-12-02T04:33:47+09:00",
  "items": [
   {
+   "tag": "WIKI",
+   "title": "渥美拓馬",
+   "body": "渥美 拓馬 は、日本の元YouTuber。Carry On所属。元株式会社Kiii所属。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%A5%E7%BE%8E%E6%8B%93%E9%A6%AC"
+  },
+  {
    "tag": "HN",
-   "title": "Behringer shuts down its German development center after 37 Years",
-   "body": "221ポイント / コメント137件。",
+   "title": "ATProto's private data protocol is now in beta",
+   "body": "7ポイント / コメント0件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50705876"
+   "url": "https://news.ycombinator.com/item?id=50719485"
   },
   {
    "tag": "WIKI",
-   "title": "北部信用組合",
-   "body": "北部信用組合（ほくぶしんようくみあい）は、かつて東京都台東区に本店を置いていた信用組合である。2015年12月14日、港区に本店を置く大東京信用組合と対等合併した。",
+   "title": "セガサターン",
+   "body": "セガサターン（SEGASATURN）は、日本においては1994年11月22日にセガ・エンタープライゼスから発売された家庭用ゲーム機である。一般にはサターンもしくはSSの略称で呼ばれる…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E9%83%A8%E4%BF%A1%E7%94%A8%E7%B5%84%E5%90%88"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%AC%E3%82%B5%E3%82%BF%E3%83%BC%E3%83%B3"
   },
   {
    "tag": "HN",
-   "title": "Cryptanalytic result from Anthropic: paper title leaked",
-   "body": "521ポイント / コメント710件。",
+   "title": "C++ Needs to Catch Up",
+   "body": "234ポイント / コメント243件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50701252"
+   "url": "https://news.ycombinator.com/item?id=50712143"
   },
   {
    "tag": "HN",
-   "title": "US public sector cyberdefenders can find vulnerabilities with Mythos …",
-   "body": "142ポイント / コメント56件。",
+   "title": "Bob's Company",
+   "body": "462ポイント / コメント260件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50701430"
+   "url": "https://news.ycombinator.com/item?id=50712373"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "快晴。最高18.9℃ / 最低4.6℃。いまは14.3℃。",
+   "body": "薄曇り。最高17.1℃ / 最低8.8℃。いまは10.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ロイ・E・ディズニー",
-   "body": "ロイ・エドワード・ディズニー は、アメリカ合衆国カリフォルニア州ロサンゼルス出身の映画プロデューサー、実業家。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A4%E3%83%BBE%E3%83%BB%E3%83%87%E3%82%A3%E3%82%BA%E3%83%8B%E3%83%BC"
   }
  ]
 }
