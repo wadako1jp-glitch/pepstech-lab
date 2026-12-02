@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-02T04:33:47+09:00",
+ "generated_at": "2026-12-03T01:12:38+09:00",
  "items": [
   {
    "tag": "WIKI",
-   "title": "渥美拓馬",
-   "body": "渥美 拓馬 は、日本の元YouTuber。Carry On所属。元株式会社Kiii所属。",
+   "title": "今池駅 (愛知県)",
+   "body": "今池駅（いまいけえき）は、愛知県名古屋市千種区今池5丁目にある、名古屋市営地下鉄の駅である。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%A5%E7%BE%8E%E6%8B%93%E9%A6%AC"
+   "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B1%A0%E9%A7%85_(%E6%84%9B%E7%9F%A5%E7%9C%8C)"
   },
   {
    "tag": "HN",
-   "title": "ATProto's private data protocol is now in beta",
-   "body": "7ポイント / コメント0件。",
+   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontro…",
+   "body": "113ポイント / コメント24件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50719485"
+   "url": "https://news.ycombinator.com/item?id=50721509"
   },
   {
    "tag": "WIKI",
-   "title": "セガサターン",
-   "body": "セガサターン（SEGASATURN）は、日本においては1994年11月22日にセガ・エンタープライゼスから発売された家庭用ゲーム機である。一般にはサターンもしくはSSの略称で呼ばれる…",
+   "title": "秋田銀行",
+   "body": "株式会社秋田銀行 は、秋田県秋田市に本店を置く地方銀行。略称は「あきぎん」。店舗は秋田県内を中心に、東北地方（山形県を除く）、北海道（札幌市と旭川市）、新潟市、東京都に展開しているほ…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%BB%E3%82%AC%E3%82%B5%E3%82%BF%E3%83%BC%E3%83%B3"
+   "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E9%8A%80%E8%A1%8C"
   },
   {
    "tag": "HN",
-   "title": "C++ Needs to Catch Up",
-   "body": "234ポイント / コメント243件。",
+   "title": "The Moat Is Sinking",
+   "body": "229ポイント / コメント249件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50712143"
-  },
-  {
-   "tag": "HN",
-   "title": "Bob's Company",
-   "body": "462ポイント / コメント260件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50712373"
+   "url": "https://news.ycombinator.com/item?id=50721809"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "薄曇り。最高17.1℃ / 最低8.8℃。いまは10.0℃。",
+   "body": "曇り。最高19.4℃ / 最低9.6℃。いまは11.2℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "HN",
+   "title": "Finding your ISP router's credentials",
+   "body": "246ポイント / コメント99件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50723105"
   }
  ]
 }
