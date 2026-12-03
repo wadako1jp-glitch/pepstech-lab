@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-03T01:12:38+09:00",
+ "generated_at": "2026-12-04T03:14:33+09:00",
  "items": [
   {
    "tag": "WIKI",
-   "title": "今池駅 (愛知県)",
-   "body": "今池駅（いまいけえき）は、愛知県名古屋市千種区今池5丁目にある、名古屋市営地下鉄の駅である。",
+   "title": "美馬牛リバティユースホステル",
+   "body": "美馬牛リバティユースホステル（びばうしリバティユースホステル）は、日本ユースホステル協会に加盟しているユースホステル。北海道美瑛町にあり、富良野線の美馬牛駅の駅舎から100mほど東に…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B1%A0%E9%A7%85_(%E6%84%9B%E7%9F%A5%E7%9C%8C)"
-  },
-  {
-   "tag": "HN",
-   "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontro…",
-   "body": "113ポイント / コメント24件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50721509"
+   "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E9%A6%AC%E7%89%9B%E3%83%AA%E3%83%90%E3%83%86%E3%82%A3%E3%83%A6%E3%83%BC%E3%82%B9%E3%83%9B%E3%82%B9%E3%83%86%E3%83%AB"
   },
   {
    "tag": "WIKI",
-   "title": "秋田銀行",
-   "body": "株式会社秋田銀行 は、秋田県秋田市に本店を置く地方銀行。略称は「あきぎん」。店舗は秋田県内を中心に、東北地方（山形県を除く）、北海道（札幌市と旭川市）、新潟市、東京都に展開しているほ…",
+   "title": "グリーン郡 (ジョージア州)",
+   "body": "グリーン郡 は、アメリカ合衆国ジョージア州にある郡である。人口は1万5994人（2010年）。郡庁所在地はグリーンズボロである。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E9%8A%80%E8%A1%8C"
-  },
-  {
-   "tag": "HN",
-   "title": "The Moat Is Sinking",
-   "body": "229ポイント / コメント249件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50721809"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E9%83%A1_(%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%82%A2%E5%B7%9E)"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高19.4℃ / 最低9.6℃。いまは11.2℃。",
+   "body": "快晴。最高14.1℃ / 最低8.4℃。いまは11.5℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Finding your ISP router's credentials",
-   "body": "246ポイント / コメント99件。",
+   "title": "Transferring Human Thoughts into Qwen",
+   "body": "134ポイント / コメント63件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50723105"
+   "url": "https://news.ycombinator.com/item?id=50745210"
+  },
+  {
+   "tag": "HN",
+   "title": "The E-ink Computing Challenge",
+   "body": "258ポイント / コメント143件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50705804"
+  },
+  {
+   "tag": "HN",
+   "title": "I wish we’d stop talking about how we’re going to cure cancer",
+   "body": "1075ポイント / コメント607件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50744748"
   }
  ]
 }
