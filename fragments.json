@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-05T10:51:35+09:00",
+ "generated_at": "2026-12-05T19:47:44+09:00",
  "items": [
+  {
+   "tag": "HN",
+   "title": "An OS with no threads: The Actor Model",
+   "body": "335ポイント / コメント149件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50758542"
+  },
+  {
+   "tag": "HN",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "body": "201ポイント / コメント124件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50769342"
+  },
+  {
+   "tag": "WIKI",
+   "title": "サヒーフ・アル＝ブハーリー",
+   "body": "サヒーフ・アル＝ブハーリー(Sahih al-Bukhari、アラビア語:صحيح البخاري)とは、イスラム教スンニ派で用いられる6つの主要なハディース集の一つ。ハディース学者…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%92%E3%83%BC%E3%83%95%E3%83%BB%E3%82%A2%E3%83%AB%EF%BC%9D%E3%83%96%E3%83%8F%E3%83%BC%E3%83%AA%E3%83%BC"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高16.0℃ / 最低5.3℃。いまは12.2℃。",
+   "body": "曇り。最高16.5℃ / 最低5.3℃。いまは11.3℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "WIKI",
-   "title": "カチンコ",
-   "body": "カチンコ は、映画の撮影に使う道具である。音の鳴る拍子木部分とショット情報を記載するボード部分からなる、フィルムによるトーキー撮影に必要な道具である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%81%E3%83%B3%E3%82%B3"
-  },
-  {
-   "tag": "HN",
-   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Redd…",
-   "body": "663ポイント / コメント257件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50759957"
-  },
-  {
    "tag": "HN",
    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-   "body": "207ポイント / コメント65件。",
+   "body": "252ポイント / コメント72件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=50764364"
   },
   {
    "tag": "WIKI",
-   "title": "各務原空襲",
-   "body": "各務原空襲（かかみがはらくうしゅう）は、第二次世界大戦（大東亜戦争）中アメリカ軍により行われた岐阜県稲葉郡那加町、蘇原町、鵜沼町、各務村、前宮村などの、現在の各務原市の地域に対する空…",
+   "title": "タインインダー",
+   "body": "タインインダー は、ミャンマーにおける土着民族を指す言葉である。原義的には「先住民族」あるいは「少数民族」の意味であるが、現代ミャンマーにおいては、この言葉は植民地化以前よりミャンマ…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%90%84%E5%8B%99%E5%8E%9F%E7%A9%BA%E8%A5%B2"
-  },
-  {
-   "tag": "HN",
-   "title": "You probably don't care about Unix File Mode and octmode bitwise comp…",
-   "body": "4ポイント / コメント0件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50753784"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%B3%E3%82%A4%E3%83%B3%E3%83%80%E3%83%BC"
   }
  ]
 }
