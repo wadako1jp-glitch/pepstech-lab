@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-06T04:18:27+09:00",
+ "generated_at": "2026-12-06T10:43:46+09:00",
  "items": [
-  {
-   "tag": "HN",
-   "title": "Website where an animated cat generates your password",
-   "body": "162ポイント / コメント55件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50773516"
-  },
-  {
-   "tag": "HN",
-   "title": "NSA, NIST, and post-quantum cryptography (2022)",
-   "body": "186ポイント / コメント22件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50770896"
-  },
-  {
-   "tag": "HN",
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the…",
-   "body": "249ポイント / コメント169件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50769052"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "霧雨。最高12.8℃ / 最低8.6℃。いまは8.6℃。",
+   "body": "霧雨。最高19.5℃ / 最低8.4℃。いまは15.8℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "WIKI",
-   "title": "湯野上温泉",
-   "body": "湯野上温泉（ゆのかみおんせん）は、福島県南会津郡下郷町（旧国陸奥国、明治以降は岩代国）にある温泉。「湯野上温泉郷」として紹介される場合もある。",
+   "title": "香流川",
+   "body": "香流川（かなれがわ）は、愛知県長久手市および名古屋市を流れる庄内川水系の一級河川。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E9%87%8E%E4%B8%8A%E6%B8%A9%E6%B3%89"
+   "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%B5%81%E5%B7%9D"
+  },
+  {
+   "tag": "HN",
+   "title": "Owls in Towels",
+   "body": "8ポイント / コメント0件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50761662"
+  },
+  {
+   "tag": "HN",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability …",
+   "body": "111ポイント / コメント45件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50773867"
   },
   {
    "tag": "WIKI",
-   "title": "玉津岡神社",
-   "body": "玉津岡神社（たまつおかじんじゃ）は、京都府綴喜郡井手町にある神社。旧社格は郷社。",
+   "title": "メキシコ料理",
+   "body": "メキシコ料理（メキシコりょうり）は、アステカ族の料理やマヤ族など先住民族の料理を母体とし、コンキスタドールのもたらしたスペイン料理の影響を受けて成立した料理である。土着の作物トウモロ…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%B4%A5%E5%B2%A1%E7%A5%9E%E7%A4%BE"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3%E6%96%99%E7%90%86"
+  },
+  {
+   "tag": "HN",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in crypt…",
+   "body": "889ポイント / コメント653件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50775641"
   }
  ]
 }
