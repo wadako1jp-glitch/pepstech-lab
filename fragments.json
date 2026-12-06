@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-06T10:43:46+09:00",
+ "generated_at": "2026-12-06T19:27:47+09:00",
  "items": [
+  {
+   "tag": "HN",
+   "title": "Minisign 2 Is Here",
+   "body": "64ポイント / コメント8件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50781605"
+  },
+  {
+   "tag": "WIKI",
+   "title": "ヴュルテンベルク自由人民州",
+   "body": "ヴュルテンベルク自由人民州 は、1918年のドイツ革命によりヴュルテンベルク王国の君主制が倒されて成立した、ドイツ国の州である。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%83%A5%E3%83%AB%E3%83%86%E3%83%B3%E3%83%99%E3%83%AB%E3%82%AF%E8%87%AA%E7%94%B1%E4%BA%BA%E6%B0%91%E5%B7%9E"
+  },
+  {
+   "tag": "HN",
+   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+   "body": "173ポイント / コメント68件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50780204"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "霧雨。最高19.5℃ / 最低8.4℃。いまは15.8℃。",
+   "body": "霧雨。最高19.3℃ / 最低8.4℃。いまは12.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "WIKI",
-   "title": "香流川",
-   "body": "香流川（かなれがわ）は、愛知県長久手市および名古屋市を流れる庄内川水系の一級河川。",
+   "title": "箱根★サン＝テグジュペリ 星の王子さまミュージアム",
+   "body": "箱根★サン＝テグジュペリ 星の王子さまミュージアム は、神奈川県足柄下郡箱根町仙石原にあった「星の王子さま」および作者のアントワーヌ・ド・サン＝テグジュペリをテーマとした博物館。運営…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%B5%81%E5%B7%9D"
+   "url": "https://ja.wikipedia.org/wiki/%E7%AE%B1%E6%A0%B9%E2%98%85%E3%82%B5%E3%83%B3%EF%BC%9D%E3%83%86%E3%82%B0%E3%82%B8%E3%83%A5%E3%83%9A%E3%83%AA_%E6%98%9F%E3%81%AE%E7%8E%8B%E5%AD%90%E3%81%95%E3%81%BE%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0"
   },
   {
    "tag": "HN",
-   "title": "Owls in Towels",
-   "body": "8ポイント / コメント0件。",
+   "title": "Yes, P-256 is probably cooked",
+   "body": "327ポイント / コメント173件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50761662"
-  },
-  {
-   "tag": "HN",
-   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability …",
-   "body": "111ポイント / コメント45件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50773867"
-  },
-  {
-   "tag": "WIKI",
-   "title": "メキシコ料理",
-   "body": "メキシコ料理（メキシコりょうり）は、アステカ族の料理やマヤ族など先住民族の料理を母体とし、コンキスタドールのもたらしたスペイン料理の影響を受けて成立した料理である。土着の作物トウモロ…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3%E6%96%99%E7%90%86"
-  },
-  {
-   "tag": "HN",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in crypt…",
-   "body": "889ポイント / コメント653件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50775641"
+   "url": "https://news.ycombinator.com/item?id=50775795"
   }
  ]
 }
