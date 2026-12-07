@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-07T10:54:02+09:00",
+ "generated_at": "2026-12-07T20:39:19+09:00",
  "items": [
   {
    "tag": "WIKI",
-   "title": "池田交通",
-   "body": "株式会社池田交通（いけだこうつう）は、茨城県鹿嶋市に本社を置くバス事業者である。2017年（平成29年）4月17日に有限会社から改組した。",
+   "title": "キタ",
+   "body": "キタは、大阪府大阪市北区の梅田を中心とした繁華街・歓楽街の総称（愛称）であり、とくに曾根崎、梅田新道を中心とする付近一帯の地を指す。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E4%BA%A4%E9%80%9A"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%BF"
   },
   {
    "tag": "HN",
-   "title": "Quantization Everywhere with Rotated Fourier Surrogate",
-   "body": "57ポイント / コメント4件。",
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly …",
+   "body": "11ポイント / コメント3件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50736518"
+   "url": "https://news.ycombinator.com/item?id=50792971"
   },
   {
    "tag": "WIKI",
-   "title": "ケンタッキー州知事の一覧",
-   "body": "ケンタッキー州知事の一覧 は、アメリカ合衆国のケンタッキー州の州知事の一覧である。",
+   "title": "パンジー",
+   "body": "パンジー はスミレ科スミレ属の小型の園芸植物の一種。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%83%E3%82%AD%E3%83%BC%E5%B7%9E%E7%9F%A5%E4%BA%8B%E3%81%AE%E4%B8%80%E8%A6%A7"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%BC"
   },
   {
    "tag": "HN",
-   "title": "Learnings from running an LLM honeypot network",
-   "body": "71ポイント / コメント12件。",
+   "title": "Funny Bugs: DMA Myths",
+   "body": "28ポイント / コメント4件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50787125"
-  },
-  {
-   "tag": "HN",
-   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "body": "128ポイント / コメント31件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50788769"
+   "url": "https://news.ycombinator.com/item?id=50747451"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "小雨。最高12.0℃ / 最低11.1℃。いまは11.7℃。",
+   "body": "小雨。最高12.0℃ / 最低11.1℃。いまは11.5℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "HN",
+   "title": "Show HN: German Enigma Machine Walkthrough",
+   "body": "144ポイント / コメント12件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50788058"
   }
  ]
 }
