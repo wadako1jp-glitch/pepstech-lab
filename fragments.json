@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-07T04:18:43+09:00",
+ "generated_at": "2026-12-07T10:54:02+09:00",
  "items": [
   {
+   "tag": "WIKI",
+   "title": "池田交通",
+   "body": "株式会社池田交通（いけだこうつう）は、茨城県鹿嶋市に本社を置くバス事業者である。2017年（平成29年）4月17日に有限会社から改組した。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E4%BA%A4%E9%80%9A"
+  },
+  {
    "tag": "HN",
-   "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "body": "198ポイント / コメント29件。",
+   "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+   "body": "57ポイント / コメント4件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50785014"
+   "url": "https://news.ycombinator.com/item?id=50736518"
   },
   {
    "tag": "WIKI",
-   "title": "ソフィー・クリスチャンセン",
-   "body": "ソフィー・クリスチャンセン は、英国の馬術競技選手。パラリンピックに4大会出場し、メダルを多数獲得している。ロンドン大学ロイヤル・ホロウェイ校の修士課程（数学分野）在学中の2008年…",
+   "title": "ケンタッキー州知事の一覧",
+   "body": "ケンタッキー州知事の一覧 は、アメリカ合衆国のケンタッキー州の州知事の一覧である。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%B3"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%83%E3%82%AD%E3%83%BC%E5%B7%9E%E7%9F%A5%E4%BA%8B%E3%81%AE%E4%B8%80%E8%A6%A7"
   },
   {
-   "tag": "WIKI",
-   "title": "学校法人上野学園 (東京都)",
-   "body": "学校法人上野学園 は、東京都台東区に本部を置く学校法人。音楽大学である上野学園短期大学及び上野学園中学校・高等学校を設置する。かつては上野学園大学を設置していた。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%AD%A6%E6%A0%A1%E6%B3%95%E4%BA%BA%E4%B8%8A%E9%87%8E%E5%AD%A6%E5%9C%92_(%E6%9D%B1%E4%BA%AC%E9%83%BD)"
+   "tag": "HN",
+   "title": "Learnings from running an LLM honeypot network",
+   "body": "71ポイント / コメント12件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50787125"
+  },
+  {
+   "tag": "HN",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "body": "128ポイント / コメント31件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50788769"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "小雨。最高12.4℃ / 最低11.2℃。いまは11.6℃。",
+   "body": "小雨。最高12.0℃ / 最低11.1℃。いまは11.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "HN",
-   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-   "body": "379ポイント / コメント118件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50780836"
-  },
-  {
-   "tag": "HN",
-   "title": "Minisign 2 Is Here",
-   "body": "175ポイント / コメント20件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50781605"
   }
  ]
 }
