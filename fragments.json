@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-08T11:07:22+09:00",
+ "generated_at": "2026-12-08T22:18:36+09:00",
  "items": [
+  {
+   "tag": "HN",
+   "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+   "body": "60ポイント / コメント3件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50776954"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高19.8℃ / 最低10.8℃。いまは16.9℃。",
+   "body": "雨。最高20.5℃ / 最低10.8℃。いまは12.8℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "WIKI",
-   "title": "福岡県立伝習館高等学校",
-   "body": "福岡県立伝習館高等学校 は、福岡県柳川市本町にある県立高等学校。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%AB%8B%E4%BC%9D%E7%BF%92%E9%A4%A8%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1"
-  },
-  {
    "tag": "HN",
-   "title": "Disruption with GitHub Actions",
-   "body": "101ポイント / コメント69件。",
+   "title": "Real Tracks Are Becoming Too Expensive for Racing Games",
+   "body": "96ポイント / コメント145件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50799396"
+   "url": "https://news.ycombinator.com/item?id=50767286"
   },
   {
    "tag": "WIKI",
-   "title": "西田有志",
-   "body": "西田 有志 は、日本の男子バレーボール選手。",
+   "title": "安田徳太郎",
+   "body": "安田 徳太郎 は、日本の医師・歴史家。ゾルゲ事件に連座して執行猶予付きの有罪判決を受けた。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E7%94%B0%E6%9C%89%E5%BF%97"
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%94%B0%E5%BE%B3%E5%A4%AA%E9%83%8E"
   },
   {
    "tag": "HN",
-   "title": "A Better UTF-8 Automaton",
-   "body": "90ポイント / コメント10件。",
+   "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in…",
+   "body": "81ポイント / コメント50件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50783437"
+   "url": "https://news.ycombinator.com/item?id=50773291"
   },
   {
-   "tag": "HN",
-   "title": "Beyond the Theorem Economy",
-   "body": "44ポイント / コメント12件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50802424"
+   "tag": "WIKI",
+   "title": "対潜ミサイル",
+   "body": "対潜ミサイル（たいせんミサイル）は、水中の潜水艦を攻撃する兵器である対潜水艦兵器 の1つである。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E6%BD%9C%E3%83%9F%E3%82%B5%E3%82%A4%E3%83%AB"
   }
  ]
 }
