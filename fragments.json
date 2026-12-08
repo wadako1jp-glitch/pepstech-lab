@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-07T20:39:19+09:00",
+ "generated_at": "2026-12-08T11:07:22+09:00",
  "items": [
-  {
-   "tag": "WIKI",
-   "title": "キタ",
-   "body": "キタは、大阪府大阪市北区の梅田を中心とした繁華街・歓楽街の総称（愛称）であり、とくに曾根崎、梅田新道を中心とする付近一帯の地を指す。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%82%BF"
-  },
-  {
-   "tag": "HN",
-   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly …",
-   "body": "11ポイント / コメント3件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50792971"
-  },
-  {
-   "tag": "WIKI",
-   "title": "パンジー",
-   "body": "パンジー はスミレ科スミレ属の小型の園芸植物の一種。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%B8%E3%83%BC"
-  },
-  {
-   "tag": "HN",
-   "title": "Funny Bugs: DMA Myths",
-   "body": "28ポイント / コメント4件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50747451"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "小雨。最高12.0℃ / 最低11.1℃。いまは11.5℃。",
+   "body": "雨。最高19.8℃ / 最低10.8℃。いまは16.9℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
+   "tag": "WIKI",
+   "title": "福岡県立伝習館高等学校",
+   "body": "福岡県立伝習館高等学校 は、福岡県柳川市本町にある県立高等学校。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%AB%8B%E4%BC%9D%E7%BF%92%E9%A4%A8%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1"
+  },
+  {
    "tag": "HN",
-   "title": "Show HN: German Enigma Machine Walkthrough",
-   "body": "144ポイント / コメント12件。",
+   "title": "Disruption with GitHub Actions",
+   "body": "101ポイント / コメント69件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50788058"
+   "url": "https://news.ycombinator.com/item?id=50799396"
+  },
+  {
+   "tag": "WIKI",
+   "title": "西田有志",
+   "body": "西田 有志 は、日本の男子バレーボール選手。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E7%94%B0%E6%9C%89%E5%BF%97"
+  },
+  {
+   "tag": "HN",
+   "title": "A Better UTF-8 Automaton",
+   "body": "90ポイント / コメント10件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50783437"
+  },
+  {
+   "tag": "HN",
+   "title": "Beyond the Theorem Economy",
+   "body": "44ポイント / コメント12件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50802424"
   }
  ]
 }
