@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-10T13:12:46+09:00",
+ "generated_at": "2026-12-11T04:46:32+09:00",
  "items": [
   {
    "tag": "WIKI",
-   "title": "イワン・ツルゲーネフ",
-   "body": "イワン・セルゲーエヴィチ・ツルゲーネフ は、フョードル・ドストエフスキー、レフ・トルストイと並んで、19世紀ロシア文学を代表する文豪である。ロシア帝国の貴族。",
+   "title": "藤井祐眞",
+   "body": "藤井 祐眞 は、日本のプロバスケットボール選手。島根県松江市出身。ポジションはポイントガード/シューティングガード。B.LEAGUE・群馬クレインサンダーズに所属している。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AF%E3%83%B3%E3%83%BB%E3%83%84%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%8D%E3%83%95"
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E7%A5%90%E7%9C%9E"
   },
   {
    "tag": "HN",
-   "title": "Proofs for Free",
-   "body": "185ポイント / コメント51件。",
+   "title": "Raspberry Pi 5 sees suspend to RAM support",
+   "body": "205ポイント / コメント82件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50826406"
+   "url": "https://news.ycombinator.com/item?id=50798046"
+  },
+  {
+   "tag": "HN",
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal i…",
+   "body": "756ポイント / コメント344件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50836606"
+  },
+  {
+   "tag": "WIKI",
+   "title": "別府市立上人小学校",
+   "body": "別府市立上人小学校 は、大分県別府市大字北石垣にある公立の小学校。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%B8%82%E7%AB%8B%E4%B8%8A%E4%BA%BA%E5%B0%8F%E5%AD%A6%E6%A0%A1"
+  },
+  {
+   "tag": "HN",
+   "title": "C# NATS: C# AI and distributed computing",
+   "body": "54ポイント / コメント17件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50797314"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高8.3℃ / 最低6.6℃。いまは7.5℃。",
+   "body": "霧雨。最高12.4℃ / 最低5.3℃。いまは5.5℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "HN",
-   "title": "Looks Like the Intelligence Explosion Will Happen in 2027 After All",
-   "body": "106ポイント / コメント126件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50822139"
-  },
-  {
-   "tag": "HN",
-   "title": "How much water and electricity does AI use?",
-   "body": "211ポイント / コメント237件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50828791"
-  },
-  {
-   "tag": "WIKI",
-   "title": "郡山市立高野小学校",
-   "body": "郡山市立高野小学校 は、福島県郡山市西田町丹伊田字万才光内610にあった公立小学校。姉妹校は豊島区立駒込小学校であった。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82%E7%AB%8B%E9%AB%98%E9%87%8E%E5%B0%8F%E5%AD%A6%E6%A0%A1"
   }
  ]
 }
