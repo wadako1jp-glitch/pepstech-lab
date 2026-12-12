@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-11T19:18:27+09:00",
+ "generated_at": "2026-12-12T13:15:06+09:00",
  "items": [
-  {
-   "tag": "HN",
-   "title": "How to Make Real Pixel Art Games with AI",
-   "body": "130ポイント / コメント59件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50849320"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "霧雨。最高12.7℃ / 最低5.3℃。いまは10.7℃。",
+   "body": "曇り。最高14.5℃ / 最低7.5℃。いまは14.2℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Bring back netbooks please",
-   "body": "416ポイント / コメント413件。",
+   "title": "France's first electronic instrument library to open in Saint-Denis",
+   "body": "39ポイント / コメント3件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50844197"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ナコーンラムパーン駅",
-   "body": "ナコーンラムパーン駅 は、タイ王国北部ラムパーン県ムアンラムパーン郡にある、タイ国有鉄道北本線の駅である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%B3%E3%83%BC%E3%83%B3%E3%83%A9%E3%83%A0%E3%83%91%E3%83%BC%E3%83%B3%E9%A7%85"
+   "url": "https://news.ycombinator.com/item?id=50806671"
   },
   {
    "tag": "HN",
-   "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
-   "body": "35ポイント / コメント7件。",
+   "title": "Show HN: Atlas of Spheres (homotopy groups, lean)",
+   "body": "4ポイント / コメント0件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50818495"
+   "url": "https://news.ycombinator.com/item?id=50810960"
+  },
+  {
+   "tag": "HN",
+   "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+   "body": "88ポイント / コメント49件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50856305"
   },
   {
    "tag": "WIKI",
-   "title": "Gmail",
-   "body": "Gmail（ジーメール）は、Googleのフリーメールサービスである。2004年4月1日に提供を開始した。",
+   "title": "蔵玉",
+   "body": "蔵玉（くらだま、くらたま）は、千葉県君津市の地名。丁番を持たない単独町名で、郵便番号は292-0536。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/Gmail"
+   "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%89"
+  },
+  {
+   "tag": "WIKI",
+   "title": "村岡兼造",
+   "body": "村岡 兼造 は、日本の政治家。位階は正三位。勲一等旭日大綬章。秋田県本荘市（現・由利本荘市）出身。血液型はB型。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B2%A1%E5%85%BC%E9%80%A0"
   }
  ]
 }
