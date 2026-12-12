@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-12T13:15:06+09:00",
+ "generated_at": "2026-12-13T04:48:11+09:00",
  "items": [
+  {
+   "tag": "HN",
+   "title": "Where We Live, and Where We Don't",
+   "body": "104ポイント / コメント45件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50866224"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高14.5℃ / 最低7.5℃。いまは14.2℃。",
+   "body": "小雨。最高10.2℃ / 最低5.3℃。いまは5.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "France's first electronic instrument library to open in Saint-Denis",
-   "body": "39ポイント / コメント3件。",
+   "title": "OpenAI proves the abc conjecture [pdf]",
+   "body": "254ポイント / コメント218件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50806671"
+   "url": "https://news.ycombinator.com/item?id=50867875"
   },
   {
    "tag": "HN",
-   "title": "Show HN: Atlas of Spheres (homotopy groups, lean)",
-   "body": "4ポイント / コメント0件。",
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board ga…",
+   "body": "124ポイント / コメント24件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50810960"
-  },
-  {
-   "tag": "HN",
-   "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
-   "body": "88ポイント / コメント49件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50856305"
+   "url": "https://news.ycombinator.com/item?id=50867196"
   },
   {
    "tag": "WIKI",
-   "title": "蔵玉",
-   "body": "蔵玉（くらだま、くらたま）は、千葉県君津市の地名。丁番を持たない単独町名で、郵便番号は292-0536。",
+   "title": "観音寺 (人吉市)",
+   "body": "観音寺（かんのんじ）は、熊本県人吉市願成寺町にある臨済宗妙心寺派の寺院。山号は正法山。本尊は聖観音。他に釈迦如来像（聖観音の右に設置）、阿弥陀如来像（聖観音の左に設置）を蔵している。…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E8%94%B5%E7%8E%89"
+   "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA_(%E4%BA%BA%E5%90%89%E5%B8%82)"
   },
   {
    "tag": "WIKI",
-   "title": "村岡兼造",
-   "body": "村岡 兼造 は、日本の政治家。位階は正三位。勲一等旭日大綬章。秋田県本荘市（現・由利本荘市）出身。血液型はB型。",
+   "title": "室町大助",
+   "body": "室町大助 は日本の俳優、殺陣師/演陣師、演出家、監督、歌手。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B2%A1%E5%85%BC%E9%80%A0"
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E7%94%BA%E5%A4%A7%E5%8A%A9"
   }
  ]
 }
