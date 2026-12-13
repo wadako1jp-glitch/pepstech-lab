@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-13T04:48:11+09:00",
+ "generated_at": "2026-12-13T17:38:31+09:00",
  "items": [
   {
+   "tag": "WIKI",
+   "title": "ライナー・クルーズ",
+   "body": "ライナー・アレン・クルーズ・モンテロ は、ドミニカ共和国サントドミンゴ出身のプロ野球選手（投手）。右投右打。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA"
+  },
+  {
    "tag": "HN",
-   "title": "Where We Live, and Where We Don't",
-   "body": "104ポイント / コメント45件。",
+   "title": "Ask HN: What are your favorite niche books?",
+   "body": "380ポイント / コメント436件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50866224"
+   "url": "https://news.ycombinator.com/item?id=50865757"
+  },
+  {
+   "tag": "HN",
+   "title": "How to Build a Free Flight SIM",
+   "body": "12ポイント / コメント1件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50837019"
+  },
+  {
+   "tag": "HN",
+   "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+   "body": "96ポイント / コメント14件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50869295"
+  },
+  {
+   "tag": "WIKI",
+   "title": "内藤政挙",
+   "body": "内藤 政挙 は、日向国延岡藩の第8代（最後）の藩主。延岡藩内藤家宗家13代。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E8%97%A4%E6%94%BF%E6%8C%99"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "小雨。最高10.2℃ / 最低5.3℃。いまは5.7℃。",
+   "body": "雨。最高10.7℃ / 最低5.0℃。いまは8.4℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "HN",
-   "title": "OpenAI proves the abc conjecture [pdf]",
-   "body": "254ポイント / コメント218件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50867875"
-  },
-  {
-   "tag": "HN",
-   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board ga…",
-   "body": "124ポイント / コメント24件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50867196"
-  },
-  {
-   "tag": "WIKI",
-   "title": "観音寺 (人吉市)",
-   "body": "観音寺（かんのんじ）は、熊本県人吉市願成寺町にある臨済宗妙心寺派の寺院。山号は正法山。本尊は聖観音。他に釈迦如来像（聖観音の右に設置）、阿弥陀如来像（聖観音の左に設置）を蔵している。…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA_(%E4%BA%BA%E5%90%89%E5%B8%82)"
-  },
-  {
-   "tag": "WIKI",
-   "title": "室町大助",
-   "body": "室町大助 は日本の俳優、殺陣師/演陣師、演出家、監督、歌手。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E7%94%BA%E5%A4%A7%E5%8A%A9"
   }
  ]
 }
