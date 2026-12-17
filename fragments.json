@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-17T22:14:19+09:00",
+ "generated_at": "2026-12-18T03:29:24+09:00",
  "items": [
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高6.2℃ / 最低4.4℃。いまは4.8℃。",
+   "body": "曇り。最高15.2℃ / 最低3.3℃。いまは3.6℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
+   "tag": "WIKI",
+   "title": "ピトケアン諸島",
+   "body": "ピトケアン諸島 は、南太平洋に位置するイギリスの海外領土。唯一の有人島であるピトケアン島をはじめとする5つの島からなる。海外領土としての正式名称はピトケアン、ヘンダーソン、デュシーお…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%88%E3%82%B1%E3%82%A2%E3%83%B3%E8%AB%B8%E5%B3%B6"
+  },
+  {
    "tag": "HN",
-   "title": "Muse Ember 1.1",
-   "body": "202ポイント / コメント83件。",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub I…",
+   "body": "99ポイント / コメント29件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50925648"
+   "url": "https://news.ycombinator.com/item?id=50936068"
+  },
+  {
+   "tag": "HN",
+   "title": "Go 1.28 Release Candidate is released",
+   "body": "36ポイント / コメント21件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50938897"
   },
   {
    "tag": "WIKI",
-   "title": "丸茂藤平",
-   "body": "丸茂 藤平 は、日本の内務官僚、官選岩手県知事。旧姓・両角。",
+   "title": "写実主義",
+   "body": "写実主義（しゃじつしゅぎ）、あるいは現実主義は、現実を空想によらず、ありのままに捉えようとする美術上、文学上の主張のこと。リアリズム 、レアリスム。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E8%8C%82%E8%97%A4%E5%B9%B3"
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%99%E5%AE%9F%E4%B8%BB%E7%BE%A9"
   },
   {
    "tag": "HN",
-   "title": "Typography of Neon Genesis Evangelion (2019)",
-   "body": "121ポイント / コメント18件。",
+   "title": "1Password Autofill Leaked Name, Email and Card Digits",
+   "body": "30ポイント / コメント12件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50866380"
-  },
-  {
-   "tag": "HN",
-   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies a…",
-   "body": "1875ポイント / コメント734件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50927980"
-  },
-  {
-   "tag": "WIKI",
-   "title": "シアラ・ブラヴォ",
-   "body": "シアラ・ブラヴォ は、アメリカ合衆国の女優。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%82%A2%E3%83%A9%E3%83%BB%E3%83%96%E3%83%A9%E3%83%B4%E3%82%A9"
+   "url": "https://news.ycombinator.com/item?id=50939439"
   }
  ]
 }
