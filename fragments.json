@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-18T03:29:24+09:00",
+ "generated_at": "2026-12-18T07:50:12+09:00",
  "items": [
+  {
+   "tag": "HN",
+   "title": "Mistral 5 Nano and Flash",
+   "body": "725ポイント / コメント210件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50940325"
+  },
+  {
+   "tag": "WIKI",
+   "title": "メイベル・チャン",
+   "body": "メイベル・チャン は、香港の映画監督。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%99%E3%83%AB%E3%83%BB%E3%83%81%E3%83%A3%E3%83%B3"
+  },
+  {
+   "tag": "WIKI",
+   "title": "日本基督教団千葉教会",
+   "body": "千葉教会（ちばきょうかい）は、千葉県千葉市中央区市場町にある日本基督教団の教会。1879年（明治12年）創立の伝統ある教会である。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9F%BA%E7%9D%A3%E6%95%99%E5%9B%A3%E5%8D%83%E8%91%89%E6%95%99%E4%BC%9A"
+  },
+  {
+   "tag": "HN",
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, loc…",
+   "body": "673ポイント / コメント313件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50933107"
+  },
+  {
+   "tag": "HN",
+   "title": "Claude Conjectures",
+   "body": "409ポイント / コメント233件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50938868"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高15.2℃ / 最低3.3℃。いまは3.6℃。",
+   "body": "曇り。最高15.5℃ / 最低4.8℃。いまは4.9℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ピトケアン諸島",
-   "body": "ピトケアン諸島 は、南太平洋に位置するイギリスの海外領土。唯一の有人島であるピトケアン島をはじめとする5つの島からなる。海外領土としての正式名称はピトケアン、ヘンダーソン、デュシーお…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%88%E3%82%B1%E3%82%A2%E3%83%B3%E8%AB%B8%E5%B3%B6"
-  },
-  {
-   "tag": "HN",
-   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub I…",
-   "body": "99ポイント / コメント29件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50936068"
-  },
-  {
-   "tag": "HN",
-   "title": "Go 1.28 Release Candidate is released",
-   "body": "36ポイント / コメント21件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50938897"
-  },
-  {
-   "tag": "WIKI",
-   "title": "写実主義",
-   "body": "写実主義（しゃじつしゅぎ）、あるいは現実主義は、現実を空想によらず、ありのままに捉えようとする美術上、文学上の主張のこと。リアリズム 、レアリスム。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%86%99%E5%AE%9F%E4%B8%BB%E7%BE%A9"
-  },
-  {
-   "tag": "HN",
-   "title": "1Password Autofill Leaked Name, Email and Card Digits",
-   "body": "30ポイント / コメント12件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50939439"
   }
  ]
 }
