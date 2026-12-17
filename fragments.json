@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-17T02:59:45+09:00",
+ "generated_at": "2026-12-17T09:11:01+09:00",
  "items": [
   {
+   "tag": "WIKI",
+   "title": "アマドゥ・オナナ",
+   "body": "アマドゥ・バ・ゾン・ジョルジュ・ムヴォム・オナナ は、セネガル・ダカール出身のサッカー選手。プレミアリーグ・アストン・ヴィラ所属。ベルギー代表。ポジションはMF。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%83%89%E3%82%A5%E3%83%BB%E3%82%AA%E3%83%8A%E3%83%8A"
+  },
+  {
+   "tag": "WIKI",
+   "title": "浜 (名古屋市)",
+   "body": "浜（はま）は、愛知県名古屋市港区の地名。現行行政地名は浜一丁目および浜二丁目。住居表示実施。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C_(%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82)"
+  },
+  {
    "tag": "HN",
-   "title": "AI attack tools are making margin calls on tech debt",
-   "body": "422ポイント / コメント256件。",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "body": "34ポイント / コメント5件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50914441"
+   "url": "https://news.ycombinator.com/item?id=50927560"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高6.4℃ / 最低4.6℃。いまは6.2℃。",
+   "body": "雨。最高6.2℃ / 最低4.6℃。いまは4.6℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "WIKI",
-   "title": "鶴ヶ嶺昭男",
-   "body": "鶴ヶ嶺 昭男 は、鹿児島県姶良市 出身で井筒部屋（ただし初土俵は時津風部屋名義）に所属した大相撲力士。本名は福薗 昭男。最高位は西関脇（1956年5月場所・1962年9月場所）。得意…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E3%83%B6%E5%B6%BA%E6%98%AD%E7%94%B7"
+   "tag": "HN",
+   "title": "What Is Entropy? A Measure of Just How Little We Know",
+   "body": "23ポイント / コメント3件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50873899"
   },
   {
    "tag": "HN",
-   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding ben…",
-   "body": "43ポイント / コメント14件。",
+   "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+   "body": "1ポイント / コメント0件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50922254"
-  },
-  {
-   "tag": "WIKI",
-   "title": "教授",
-   "body": "教員における教授 は、教育機関や研究機関における教育・研究面での指導的な立場の職階の一つ。大学（短期大学および大学院を含む）、高等専門学校といった高等教育を行う教育施設では世界各地に…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%95%99%E6%8E%88"
-  },
-  {
-   "tag": "HN",
-   "title": "Allstate has been attacked almost continuously by AI tools",
-   "body": "153ポイント / コメント96件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50921788"
+   "url": "https://news.ycombinator.com/item?id=50922351"
   }
  ]
 }
