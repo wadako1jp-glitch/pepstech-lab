@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-18T07:50:12+09:00",
+ "generated_at": "2026-12-18T11:23:24+09:00",
  "items": [
   {
-   "tag": "HN",
-   "title": "Mistral 5 Nano and Flash",
-   "body": "725ポイント / コメント210件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50940325"
-  },
-  {
    "tag": "WIKI",
-   "title": "メイベル・チャン",
-   "body": "メイベル・チャン は、香港の映画監督。",
+   "title": "メアリー＝ルイーズ・パーカー",
+   "body": "メアリー＝ルイーズ・パーカー は、アメリカ合衆国サウスカロライナ州出身の女優である。これまでに、エミー賞、トニー賞、ゴールデングローブ賞などを受賞。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%99%E3%83%AB%E3%83%BB%E3%83%81%E3%83%A3%E3%83%B3"
-  },
-  {
-   "tag": "WIKI",
-   "title": "日本基督教団千葉教会",
-   "body": "千葉教会（ちばきょうかい）は、千葉県千葉市中央区市場町にある日本基督教団の教会。1879年（明治12年）創立の伝統ある教会である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%9F%BA%E7%9D%A3%E6%95%99%E5%9B%A3%E5%8D%83%E8%91%89%E6%95%99%E4%BC%9A"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%83%AA%E3%83%BC%EF%BC%9D%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AB%E3%83%BC"
   },
   {
    "tag": "HN",
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, loc…",
-   "body": "673ポイント / コメント313件。",
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "body": "639ポイント / コメント242件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50933107"
-  },
-  {
-   "tag": "HN",
-   "title": "Claude Conjectures",
-   "body": "409ポイント / コメント233件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50938868"
+   "url": "https://news.ycombinator.com/item?id=50936177"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高15.5℃ / 最低4.8℃。いまは4.9℃。",
+   "body": "曇り。最高15.8℃ / 最低4.9℃。いまは13.4℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "HN",
+   "title": "Gmail \"Send as\" for third-party accounts is staying",
+   "body": "42ポイント / コメント14件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50931799"
+  },
+  {
+   "tag": "WIKI",
+   "title": "新潟県道339号小栗山川口線",
+   "body": "新潟県道339号小栗山川口線 は、新潟県小千谷市から同県長岡市に至る一般県道である。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%9C%8C%E9%81%93339%E5%8F%B7%E5%B0%8F%E6%A0%97%E5%B1%B1%E5%B7%9D%E5%8F%A3%E7%B7%9A"
+  },
+  {
+   "tag": "HN",
+   "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+   "body": "101ポイント / コメント27件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50926759"
   }
  ]
 }
