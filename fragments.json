@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-18T18:42:07+09:00",
+ "generated_at": "2026-12-19T01:17:23+09:00",
  "items": [
-  {
-   "tag": "WIKI",
-   "title": "アーサ汁",
-   "body": "アーサ汁（アーサじる）は、沖縄県の郷土料理。ヒトエグサと島豆腐を使った汁物のこと。アーサー汁、アーサ（アーサー）スープとも呼ばれる。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B5%E6%B1%81"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高16.6℃ / 最低4.9℃。いまは11.3℃。",
+   "body": "薄曇り。最高12.2℃ / 最低6.4℃。いまは8.3℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-   "body": "368ポイント / コメント412件。",
+   "title": "Everything Is Shit Now",
+   "body": "724ポイント / コメント402件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50934614"
+   "url": "https://news.ycombinator.com/item?id=50950460"
   },
   {
    "tag": "HN",
-   "title": "BX3D Engine for NES",
-   "body": "189ポイント / コメント29件。",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "body": "28ポイント / コメント2件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50935913"
+   "url": "https://news.ycombinator.com/item?id=50953208"
+  },
+  {
+   "tag": "HN",
+   "title": "Unshredding the Epstein Files",
+   "body": "841ポイント / コメント307件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50930817"
   },
   {
    "tag": "WIKI",
-   "title": "カルロス・ビセンテ",
-   "body": "カルロス・ビセンテ・ロブレス は、スペイン・アラゴン州サラゴサ出身のサッカー選手。EFLチャンピオンシップ・バーミンガム・シティFC所属。ポジションはフォワード（ウイング）。",
+   "title": "アディ・ジョス",
+   "body": "エイドリアン・\"アディ\"・ジョス は、アメリカ合衆国ウィスコンシン州ウッドランド出身のプロ野球選手（投手）。右投げ右打ち。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%AD%E3%82%B9%E3%83%BB%E3%83%93%E3%82%BB%E3%83%B3%E3%83%86"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%87%E3%82%A3%E3%83%BB%E3%82%B8%E3%83%A7%E3%82%B9"
   },
   {
-   "tag": "HN",
-   "title": "The Hacker News community in your city",
-   "body": "346ポイント / コメント95件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50947153"
+   "tag": "WIKI",
+   "title": "梅花園駅",
+   "body": "梅花園駅 は、中華人民共和国広東省広州市天河区興華街道にある広州地下鉄3号線の駅。駅番号は3/20。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E5%9C%92%E9%A7%85"
   }
  ]
 }
