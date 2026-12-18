@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-19T01:17:23+09:00",
+ "generated_at": "2026-12-19T06:09:50+09:00",
  "items": [
+  {
+   "tag": "WIKI",
+   "title": "王水",
+   "body": "王水 は、濃塩酸と濃硝酸を3:1のモル比で混合してできる橙赤色の液体である。CAS登録番号は8007-56-5。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E6%B0%B4"
+  },
+  {
+   "tag": "HN",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "body": "72ポイント / コメント39件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50955160"
+  },
+  {
+   "tag": "HN",
+   "title": "IP address retention by ISPs approved in Germany",
+   "body": "426ポイント / コメント337件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50950000"
+  },
+  {
+   "tag": "WIKI",
+   "title": "大野豊 (野球)",
+   "body": "大野 豊 は、島根県出雲市出身の元プロ野球選手（投手、左投左打）。現在は野球解説者として活動している。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E8%B1%8A_(%E9%87%8E%E7%90%83)"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "薄曇り。最高12.2℃ / 最低6.4℃。いまは8.3℃。",
+   "body": "薄曇り。最高12.0℃ / 最低6.1℃。いまは6.5℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Everything Is Shit Now",
-   "body": "724ポイント / コメント402件。",
+   "title": "Gemini Helium",
+   "body": "458ポイント / コメント396件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50950460"
-  },
-  {
-   "tag": "HN",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "body": "28ポイント / コメント2件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50953208"
-  },
-  {
-   "tag": "HN",
-   "title": "Unshredding the Epstein Files",
-   "body": "841ポイント / コメント307件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50930817"
-  },
-  {
-   "tag": "WIKI",
-   "title": "アディ・ジョス",
-   "body": "エイドリアン・\"アディ\"・ジョス は、アメリカ合衆国ウィスコンシン州ウッドランド出身のプロ野球選手（投手）。右投げ右打ち。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%87%E3%82%A3%E3%83%BB%E3%82%B8%E3%83%A7%E3%82%B9"
-  },
-  {
-   "tag": "WIKI",
-   "title": "梅花園駅",
-   "body": "梅花園駅 は、中華人民共和国広東省広州市天河区興華街道にある広州地下鉄3号線の駅。駅番号は3/20。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E5%9C%92%E9%A7%85"
+   "url": "https://news.ycombinator.com/item?id=50953587"
   }
  ]
 }
