@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-18T11:23:24+09:00",
+ "generated_at": "2026-12-18T18:42:07+09:00",
  "items": [
   {
    "tag": "WIKI",
-   "title": "メアリー＝ルイーズ・パーカー",
-   "body": "メアリー＝ルイーズ・パーカー は、アメリカ合衆国サウスカロライナ州出身の女優である。これまでに、エミー賞、トニー賞、ゴールデングローブ賞などを受賞。",
+   "title": "アーサ汁",
+   "body": "アーサ汁（アーサじる）は、沖縄県の郷土料理。ヒトエグサと島豆腐を使った汁物のこと。アーサー汁、アーサ（アーサー）スープとも呼ばれる。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A2%E3%83%AA%E3%83%BC%EF%BC%9D%E3%83%AB%E3%82%A4%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%91%E3%83%BC%E3%82%AB%E3%83%BC"
-  },
-  {
-   "tag": "HN",
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "body": "639ポイント / コメント242件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50936177"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B5%E6%B1%81"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高15.8℃ / 最低4.9℃。いまは13.4℃。",
+   "body": "曇り。最高16.6℃ / 最低4.9℃。いまは11.3℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Gmail \"Send as\" for third-party accounts is staying",
-   "body": "42ポイント / コメント14件。",
+   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+   "body": "368ポイント / コメント412件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50931799"
-  },
-  {
-   "tag": "WIKI",
-   "title": "新潟県道339号小栗山川口線",
-   "body": "新潟県道339号小栗山川口線 は、新潟県小千谷市から同県長岡市に至る一般県道である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E7%9C%8C%E9%81%93339%E5%8F%B7%E5%B0%8F%E6%A0%97%E5%B1%B1%E5%B7%9D%E5%8F%A3%E7%B7%9A"
+   "url": "https://news.ycombinator.com/item?id=50934614"
   },
   {
    "tag": "HN",
-   "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
-   "body": "101ポイント / コメント27件。",
+   "title": "BX3D Engine for NES",
+   "body": "189ポイント / コメント29件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50926759"
+   "url": "https://news.ycombinator.com/item?id=50935913"
+  },
+  {
+   "tag": "WIKI",
+   "title": "カルロス・ビセンテ",
+   "body": "カルロス・ビセンテ・ロブレス は、スペイン・アラゴン州サラゴサ出身のサッカー選手。EFLチャンピオンシップ・バーミンガム・シティFC所属。ポジションはフォワード（ウイング）。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AB%E3%83%AD%E3%82%B9%E3%83%BB%E3%83%93%E3%82%BB%E3%83%B3%E3%83%86"
+  },
+  {
+   "tag": "HN",
+   "title": "The Hacker News community in your city",
+   "body": "346ポイント / コメント95件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50947153"
   }
  ]
 }
