@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-19T06:09:50+09:00",
+ "generated_at": "2026-12-19T09:33:59+09:00",
  "items": [
   {
-   "tag": "WIKI",
-   "title": "王水",
-   "body": "王水 は、濃塩酸と濃硝酸を3:1のモル比で混合してできる橙赤色の液体である。CAS登録番号は8007-56-5。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E6%B0%B4"
-  },
-  {
    "tag": "HN",
-   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-   "body": "72ポイント / コメント39件。",
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "body": "149ポイント / コメント53件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50955160"
-  },
-  {
-   "tag": "HN",
-   "title": "IP address retention by ISPs approved in Germany",
-   "body": "426ポイント / コメント337件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50950000"
+   "url": "https://news.ycombinator.com/item?id=50957204"
   },
   {
    "tag": "WIKI",
-   "title": "大野豊 (野球)",
-   "body": "大野 豊 は、島根県出雲市出身の元プロ野球選手（投手、左投左打）。現在は野球解説者として活動している。",
+   "title": "吉野町 (弘前市)",
+   "body": "吉野町（よしのちょう）は、青森県弘前市の地名。2017年6月1日現在の人口は75人、世帯数は39世帯。郵便番号は036-8188。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E8%B1%8A_(%E9%87%8E%E7%90%83)"
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E7%94%BA_(%E5%BC%98%E5%89%8D%E5%B8%82)"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "薄曇り。最高12.0℃ / 最低6.1℃。いまは6.5℃。",
+   "body": "曇り。最高12.4℃ / 最低6.4℃。いまは8.6℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
+   "tag": "WIKI",
+   "title": "犬養木堂記念館",
+   "body": "犬養木堂記念館（いぬかいぼくどうきねんかん）は、 岡山県岡山市北区にある岡山県立の犬養毅の記念館。なお、「木堂」は犬養毅の号である。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E9%A4%8A%E6%9C%A8%E5%A0%82%E8%A8%98%E5%BF%B5%E9%A4%A8"
+  },
+  {
    "tag": "HN",
-   "title": "Gemini Helium",
-   "body": "458ポイント / コメント396件。",
+   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Dr…",
+   "body": "26ポイント / コメント1件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50953587"
+   "url": "https://news.ycombinator.com/item?id=50957129"
+  },
+  {
+   "tag": "HN",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "body": "387ポイント / コメント167件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50953208"
   }
  ]
 }
