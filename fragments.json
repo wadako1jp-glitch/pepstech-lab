@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-19T15:18:21+09:00",
+ "generated_at": "2026-12-19T22:16:39+09:00",
  "items": [
   {
+   "tag": "WIKI",
+   "title": "礼状",
+   "body": "礼状（れいじょう）とは相手方に感謝の気持ちを表した手紙、儀礼のための書簡である。書簡の性質上、御礼状（おれいじょう、おんれいじょう）、お礼状と美化語の接頭辞をつけることが多い。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A4%BC%E7%8A%B6"
+  },
+  {
    "tag": "HN",
-   "title": "Anna's Archive Torrent Swarm Triage",
-   "body": "1017ポイント / コメント295件。",
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "body": "530ポイント / コメント450件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50955002"
+   "url": "https://news.ycombinator.com/item?id=50957790"
+  },
+  {
+   "tag": "HN",
+   "title": "Show HN: ML News – Hacker News for machine learning related content",
+   "body": "19ポイント / コメント12件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50962553"
+  },
+  {
+   "tag": "WIKI",
+   "title": "水路",
+   "body": "水路 とは、人工的に造られた水を流すための構造物である。広義には河川や湖沼、ため池、調整池なども含む総称として使われる場合がある。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%B7%AF"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "薄曇り。最高12.2℃ / 最低6.4℃。いまは12.1℃。",
+   "body": "薄曇り。最高12.0℃ / 最低6.4℃。いまは7.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-   "body": "34ポイント / コメント6件。",
+   "title": "“Reject all” didn’t stop tracking on popular websites where the click…",
+   "body": "314ポイント / コメント152件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50921806"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ゴシェン郡 (ワイオミング州)",
-   "body": "ゴシェン郡 は、アメリカ合衆国ワイオミング州にある郡。2005年の推定人口は12,243人で、郡庁所在地はトーリントン（Torrington）である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B7%E3%82%A7%E3%83%B3%E9%83%A1_(%E3%83%AF%E3%82%A4%E3%82%AA%E3%83%9F%E3%83%B3%E3%82%B0%E5%B7%9E)"
-  },
-  {
-   "tag": "HN",
-   "title": "British tax agency was hacked and never told 8.5M people their data w…",
-   "body": "429ポイント / コメント79件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50955223"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ボラボラ島",
-   "body": "ボラボラ島 は、フランス領ポリネシアのソシエテ諸島にある島である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%A9%E3%83%9C%E3%83%A9%E5%B3%B6"
+   "url": "https://news.ycombinator.com/item?id=50961743"
   }
  ]
 }
