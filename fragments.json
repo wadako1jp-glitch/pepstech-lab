@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-19T09:33:59+09:00",
+ "generated_at": "2026-12-19T15:18:21+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-   "body": "149ポイント / コメント53件。",
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "body": "1017ポイント / コメント295件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50957204"
-  },
-  {
-   "tag": "WIKI",
-   "title": "吉野町 (弘前市)",
-   "body": "吉野町（よしのちょう）は、青森県弘前市の地名。2017年6月1日現在の人口は75人、世帯数は39世帯。郵便番号は036-8188。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E7%94%BA_(%E5%BC%98%E5%89%8D%E5%B8%82)"
+   "url": "https://news.ycombinator.com/item?id=50955002"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高12.4℃ / 最低6.4℃。いまは8.6℃。",
+   "body": "薄曇り。最高12.2℃ / 最低6.4℃。いまは12.1℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
+   "tag": "HN",
+   "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+   "body": "34ポイント / コメント6件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50921806"
+  },
+  {
    "tag": "WIKI",
-   "title": "犬養木堂記念館",
-   "body": "犬養木堂記念館（いぬかいぼくどうきねんかん）は、 岡山県岡山市北区にある岡山県立の犬養毅の記念館。なお、「木堂」は犬養毅の号である。",
+   "title": "ゴシェン郡 (ワイオミング州)",
+   "body": "ゴシェン郡 は、アメリカ合衆国ワイオミング州にある郡。2005年の推定人口は12,243人で、郡庁所在地はトーリントン（Torrington）である。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8A%AC%E9%A4%8A%E6%9C%A8%E5%A0%82%E8%A8%98%E5%BF%B5%E9%A4%A8"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B4%E3%82%B7%E3%82%A7%E3%83%B3%E9%83%A1_(%E3%83%AF%E3%82%A4%E3%82%AA%E3%83%9F%E3%83%B3%E3%82%B0%E5%B7%9E)"
   },
   {
    "tag": "HN",
-   "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Dr…",
-   "body": "26ポイント / コメント1件。",
+   "title": "British tax agency was hacked and never told 8.5M people their data w…",
+   "body": "429ポイント / コメント79件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50957129"
+   "url": "https://news.ycombinator.com/item?id=50955223"
   },
   {
-   "tag": "HN",
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "body": "387ポイント / コメント167件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50953208"
+   "tag": "WIKI",
+   "title": "ボラボラ島",
+   "body": "ボラボラ島 は、フランス領ポリネシアのソシエテ諸島にある島である。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%A9%E3%83%9C%E3%83%A9%E5%B3%B6"
   }
  ]
 }
