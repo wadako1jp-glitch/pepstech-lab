@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-20T10:01:28+09:00",
+ "generated_at": "2026-12-20T15:26:13+09:00",
  "items": [
+  {
+   "tag": "HN",
+   "title": "1Password to stop using Linux devices after fake job interview led to…",
+   "body": "331ポイント / コメント302件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50965782"
+  },
+  {
+   "tag": "HN",
+   "title": "FLAME: Modified LAME MP3 encoder",
+   "body": "166ポイント / コメント65件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50945868"
+  },
+  {
+   "tag": "WIKI",
+   "title": "大慈恩寺 (成田市)",
+   "body": "大慈恩寺（だいじおんじ）は、千葉県成田市吉岡にある真言宗智山派の寺院。山号は雲富山。院号は池光院。本尊は釈迦如来。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%85%88%E6%81%A9%E5%AF%BA_(%E6%88%90%E7%94%B0%E5%B8%82)"
+  },
+  {
+   "tag": "WIKI",
+   "title": "保元寺",
+   "body": "保元寺（ほげんじ、ほうげんじ）は、東京都台東区にある浄土宗の寺院。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E5%85%83%E5%AF%BA"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高6.4℃ / 最低0.7℃。いまは3.8℃。",
+   "body": "小雨。最高6.4℃ / 最低0.8℃。いまは1.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and …",
-   "body": "61ポイント / コメント3件。",
+   "title": "What code looks like when you're blind",
+   "body": "304ポイント / コメント39件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50969462"
-  },
-  {
-   "tag": "HN",
-   "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-   "body": "34ポイント / コメント8件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50969998"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ニミッツ級航空母艦",
-   "body": "ニミッツ級航空母艦 は、アメリカ海軍の原子力空母の艦級。世界で初めて量産された原子力空母であり、世界最大級・史上最大級の軍艦としても知られる。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9F%E3%83%83%E3%83%84%E7%B4%9A%E8%88%AA%E7%A9%BA%E6%AF%8D%E8%89%A6"
-  },
-  {
-   "tag": "HN",
-   "title": "Don't pay Claude API rates",
-   "body": "312ポイント / コメント159件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50971112"
-  },
-  {
-   "tag": "WIKI",
-   "title": "道源権治",
-   "body": "道源 権治 は、明治から昭和時代前期の政治家。貴族院多額納税者議員。衆議院議員（1期）。勲等は勲四等。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E6%BA%90%E6%A8%A9%E6%B2%BB"
+   "url": "https://news.ycombinator.com/item?id=50965110"
   }
  ]
 }
