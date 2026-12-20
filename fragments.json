@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-21T03:29:19+09:00",
+ "generated_at": "2026-12-21T07:27:58+09:00",
  "items": [
-  {
-   "tag": "WIKI",
-   "title": "フランス (戦艦)",
-   "body": "フランス (フランス語:France) はフランス海軍の戦艦。クールベ級。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9_(%E6%88%A6%E8%89%A6)"
-  },
-  {
-   "tag": "HN",
-   "title": "What if the genie helped us experience beauty in code?",
-   "body": "26ポイント / コメント4件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50940676"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "強い霧雨。最高4.4℃ / 最低0.7℃。いまは1.5℃。",
+   "body": "強い霧雨。最高4.4℃ / 最低0.7℃。いまは2.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "The next version of Bluetooth will stream video",
-   "body": "24ポイント / コメント10件。",
+   "title": "Rome: Rise and Fall – A new C64 strategy game",
+   "body": "168ポイント / コメント57件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50960527"
+   "url": "https://news.ycombinator.com/item?id=50937697"
   },
   {
    "tag": "WIKI",
-   "title": "北海道教育大学附属旭川中学校",
-   "body": "北海道教育大学附属旭川中学校（ほっかいどうきょういくだいがくふぞくあさひかわちゅうがっこう）は、北海道旭川市にある北海道教育大学附属の中学校。北海道教育大学4校の一つ。",
+   "title": "ハッチョウトンボ",
+   "body": "ハッチョウトンボ は、トンボ科ハッチョウトンボ属に分類されるトンボの一種。日本一小さなトンボとして知られ、世界的にも最小の部類に属する。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93%E6%95%99%E8%82%B2%E5%A4%A7%E5%AD%A6%E9%99%84%E5%B1%9E%E6%97%AD%E5%B7%9D%E4%B8%AD%E5%AD%A6%E6%A0%A1"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%83%81%E3%83%A7%E3%82%A6%E3%83%88%E3%83%B3%E3%83%9C"
+  },
+  {
+   "tag": "WIKI",
+   "title": "モトダツ",
+   "body": "モトダツ（学名：Belone belone は、ダツ目ダツ科に属する魚類。Belone はギリシャ語で「針」を意味する。北・中央アメリカに分布するガーパイク 、同じダツ目のハマダツと…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%88%E3%83%80%E3%83%84"
   },
   {
    "tag": "HN",
-   "title": "Great Stalacpipe Organ",
-   "body": "74ポイント / コメント18件。",
+   "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+   "body": "73ポイント / コメント41件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50950128"
+   "url": "https://news.ycombinator.com/item?id=50977830"
+  },
+  {
+   "tag": "HN",
+   "title": "The next version of Bluetooth will stream video",
+   "body": "81ポイント / コメント58件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50960527"
   }
  ]
 }
