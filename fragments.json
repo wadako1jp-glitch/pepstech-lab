@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-21T11:11:57+09:00",
+ "generated_at": "2026-12-21T17:59:54+09:00",
  "items": [
   {
+   "tag": "WIKI",
+   "title": "沖縄アリーナ",
+   "body": "沖縄アリーナ は、沖縄県沖縄市のコザ運動公園（沖縄市総合運動場）にある多目的アリーナ。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%B8%84%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A"
+  },
+  {
    "tag": "HN",
-   "title": "Lode Runner 2099 (now with online vs/coop play)",
-   "body": "75ポイント / コメント26件。",
+   "title": "Block Anthropic traffic from your websites",
+   "body": "1544ポイント / コメント620件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50979374"
+   "url": "https://news.ycombinator.com/item?id=50976255"
+  },
+  {
+   "tag": "HN",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "body": "254ポイント / コメント129件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50984235"
+  },
+  {
+   "tag": "WIKI",
+   "title": "西光寺 (本巣市)",
+   "body": "西光寺（さいこうじ）は岐阜県本巣市根尾水鳥にある阿弥陀如来を本尊とする浄土真宗本願寺派の寺院で、山号は水鳥山と称する。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%85%89%E5%AF%BA_(%E6%9C%AC%E5%B7%A3%E5%B8%82)"
+  },
+  {
+   "tag": "HN",
+   "title": "Rocq4All: A certified kernel for Lean and Rocq",
+   "body": "28ポイント / コメント11件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50950316"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "強い霧雨。最高2.4℃ / 最低0.2℃。いまは1.2℃。",
+   "body": "強い霧雨。最高3.3℃ / 最低0.9℃。いまは3.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "HN",
-   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-   "body": "208ポイント / コメント65件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50939404"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ホ・ユンジン",
-   "body": "ホ・ユンジン は、大韓民国の女性歌手。韓国の女性アイドルグループ・LE SSERAFIMのメンバー。本名に使われている漢字には、「まこと」という意味がある。韓国・ソウル特別市生まれ、…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%BB%E3%83%A6%E3%83%B3%E3%82%B8%E3%83%B3"
-  },
-  {
-   "tag": "HN",
-   "title": "Rome: Rise and Fall – A new C64 strategy game",
-   "body": "190ポイント / コメント64件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50937697"
-  },
-  {
-   "tag": "WIKI",
-   "title": "アンヌ・マリー・マルティノッジ",
-   "body": "アンヌ・マリー・マルティノッジ は、コンティ公アルマンの妻。イタリア語名アンナ・マリーア・マルティノッツィ。いわゆる「マザリネット」の一人である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%8C%E3%83%BB%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%9E%E3%83%AB%E3%83%86%E3%82%A3%E3%83%8E%E3%83%83%E3%82%B8"
   }
  ]
 }
