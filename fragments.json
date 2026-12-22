@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-22T10:29:35+09:00",
+ "generated_at": "2026-12-22T17:59:40+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "OpenAI Voyager",
-   "body": "537ポイント / コメント389件。",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "body": "150ポイント / コメント29件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50990681"
+   "url": "https://news.ycombinator.com/item?id=51000025"
   },
   {
    "tag": "HN",
-   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-   "body": "320ポイント / コメント121件。",
+   "title": "Git 2.98",
+   "body": "213ポイント / コメント65件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50989948"
-  },
-  {
-   "tag": "WIKI",
-   "title": "電鉄石田駅",
-   "body": "電鉄石田駅（でんてついしだえき）は、富山県黒部市岡にある富山地方鉄道本線の駅である。駅番号はT26。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E9%89%84%E7%9F%B3%E7%94%B0%E9%A7%85"
+   "url": "https://news.ycombinator.com/item?id=50994523"
   },
   {
    "tag": "HN",
-   "title": "Opus 5.6 can't write a tokenizer",
-   "body": "643ポイント / コメント209件。",
+   "title": "\"I can't give you that tokenizer\"",
+   "body": "1921ポイント / コメント563件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
-   "tag": "天気",
-   "title": "東京 きょう",
-   "body": "曇り。最高9.9℃ / 最低0.3℃。いまは5.0℃。",
-   "src": "open-meteo.com",
-   "url": "https://open-meteo.com/"
+   "tag": "WIKI",
+   "title": "阪神高速11号池田線",
+   "body": "阪神高速11号池田線 は、大阪府大阪市西区の中之島JCTから池田市の池田出入口および、豊中市の蛍池JCTから池田市の池田木部出入口へ至る、阪神高速道路の路線である。大阪国際空港や名神…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E7%A5%9E%E9%AB%98%E9%80%9F11%E5%8F%B7%E6%B1%A0%E7%94%B0%E7%B7%9A"
   },
   {
    "tag": "WIKI",
-   "title": "Minecraftの音楽",
-   "body": "『Minecraft』の音楽（マインクラフトのおんがく）は、2011年のビデオゲーム『Minecraft』向けに作曲された音楽である。主にドイツの音楽家であるC418として知られる、…",
+   "title": "チャ・ウミン",
+   "body": "チャ・ウミン は、韓国の俳優。釜山広域市出身。JUST ENTERTAINMENT所属。本名はキム・ミヌ（김민우）。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/Minecraft%E3%81%AE%E9%9F%B3%E6%A5%BD"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BB%E3%82%A6%E3%83%9F%E3%83%B3"
+  },
+  {
+   "tag": "天気",
+   "title": "東京 きょう",
+   "body": "曇り。最高9.6℃ / 最低0.3℃。いまは7.4℃。",
+   "src": "open-meteo.com",
+   "url": "https://open-meteo.com/"
   }
  ]
 }
