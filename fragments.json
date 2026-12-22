@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-22T04:03:20+09:00",
+ "generated_at": "2026-12-22T10:29:35+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-   "body": "256ポイント / コメント82件。",
+   "title": "OpenAI Voyager",
+   "body": "537ポイント / コメント389件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50990663"
+   "url": "https://news.ycombinator.com/item?id=50990681"
   },
   {
    "tag": "HN",
-   "title": "Working on Servo and improving the web platform for everyone",
-   "body": "366ポイント / コメント113件。",
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "body": "320ポイント / コメント121件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50988234"
+   "url": "https://news.ycombinator.com/item?id=50989948"
   },
   {
    "tag": "WIKI",
-   "title": "広島県立呉南特別支援学校",
-   "body": "広島県立呉南特別支援学校（ひろしまけんりつくれみなみとくべつしえんがっこう)は、広島県呉市阿賀中央五丁目にある県立特別支援学校。聴覚障害と知的障害の併置校。",
+   "title": "電鉄石田駅",
+   "body": "電鉄石田駅（でんてついしだえき）は、富山県黒部市岡にある富山地方鉄道本線の駅である。駅番号はT26。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E7%9C%8C%E7%AB%8B%E5%91%89%E5%8D%97%E7%89%B9%E5%88%A5%E6%94%AF%E6%8F%B4%E5%AD%A6%E6%A0%A1"
+   "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E9%89%84%E7%9F%B3%E7%94%B0%E9%A7%85"
+  },
+  {
+   "tag": "HN",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "body": "643ポイント / コメント209件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=50999227"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高10.2℃ / 最低-0.3℃。いまは0.6℃。",
+   "body": "曇り。最高9.9℃ / 最低0.3℃。いまは5.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "WIKI",
-   "title": "デニス・クドラ",
-   "body": "デニス・クドラ は、アメリカ・バージニア州アーリントン出身の男子プロテニス選手。ATPツアーでの優勝はまだない。自己最高ランキングはシングルス53位。身長180cm、体重79kg。右…",
+   "title": "Minecraftの音楽",
+   "body": "『Minecraft』の音楽（マインクラフトのおんがく）は、2011年のビデオゲーム『Minecraft』向けに作曲された音楽である。主にドイツの音楽家であるC418として知られる、…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%8B%E3%82%B9%E3%83%BB%E3%82%AF%E3%83%89%E3%83%A9"
-  },
-  {
-   "tag": "HN",
-   "title": "Meta Spies on Muse Conversations",
-   "body": "371ポイント / コメント125件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50989599"
+   "url": "https://ja.wikipedia.org/wiki/Minecraft%E3%81%AE%E9%9F%B3%E6%A5%BD"
   }
  ]
 }
