@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-22T17:59:40+09:00",
+ "generated_at": "2026-12-23T01:51:27+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-   "body": "150ポイント / コメント29件。",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense A…",
+   "body": "1377ポイント / コメント414件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51000025"
+   "url": "https://news.ycombinator.com/item?id=51002442"
   },
   {
    "tag": "HN",
-   "title": "Git 2.98",
-   "body": "213ポイント / コメント65件。",
+   "title": "A Language Model Built by Hand",
+   "body": "65ポイント / コメント21件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50994523"
+   "url": "https://news.ycombinator.com/item?id=51005287"
   },
   {
    "tag": "HN",
-   "title": "\"I can't give you that tokenizer\"",
-   "body": "1921ポイント / コメント563件。",
+   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission…",
+   "body": "21ポイント / コメント16件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=50999227"
+   "url": "https://news.ycombinator.com/item?id=51006898"
   },
   {
    "tag": "WIKI",
-   "title": "阪神高速11号池田線",
-   "body": "阪神高速11号池田線 は、大阪府大阪市西区の中之島JCTから池田市の池田出入口および、豊中市の蛍池JCTから池田市の池田木部出入口へ至る、阪神高速道路の路線である。大阪国際空港や名神…",
+   "title": "PSR B1913+16",
+   "body": "PSR B1913+16は、別の中性子星と共通の重心を回る連星系を形成するパルサー（連星パルサー）である。1974年、マサチューセッツ大学アマースト校のラッセル・ハルスとジョゼフ・テ…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E7%A5%9E%E9%AB%98%E9%80%9F11%E5%8F%B7%E6%B1%A0%E7%94%B0%E7%B7%9A"
-  },
-  {
-   "tag": "WIKI",
-   "title": "チャ・ウミン",
-   "body": "チャ・ウミン は、韓国の俳優。釜山広域市出身。JUST ENTERTAINMENT所属。本名はキム・ミヌ（김민우）。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BB%E3%82%A6%E3%83%9F%E3%83%B3"
+   "url": "https://ja.wikipedia.org/wiki/PSR_B1913%2B16"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高9.6℃ / 最低0.3℃。いまは7.4℃。",
+   "body": "雨。最高11.5℃ / 最低2.0℃。いまは3.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "WIKI",
+   "title": "ボラジン (ステロイド)",
+   "body": "ボラジン または、2α-メチル-5α-アンドロスタン-17β-オール-3-オンアジン は、ジヒドロテストステロン (DHT) 類に属する合成アンドロゲン/アナボリックステロイド (A…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%A9%E3%82%B8%E3%83%B3_(%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%83%89)"
   }
  ]
 }
