@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-23T01:51:27+09:00",
+ "generated_at": "2026-12-23T07:01:25+09:00",
  "items": [
-  {
-   "tag": "HN",
-   "title": "Claude won't finish an XSS audit on my own website without “Defense A…",
-   "body": "1377ポイント / コメント414件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51002442"
-  },
-  {
-   "tag": "HN",
-   "title": "A Language Model Built by Hand",
-   "body": "65ポイント / コメント21件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51005287"
-  },
-  {
-   "tag": "HN",
-   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission…",
-   "body": "21ポイント / コメント16件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51006898"
-  },
-  {
-   "tag": "WIKI",
-   "title": "PSR B1913+16",
-   "body": "PSR B1913+16は、別の中性子星と共通の重心を回る連星系を形成するパルサー（連星パルサー）である。1974年、マサチューセッツ大学アマースト校のラッセル・ハルスとジョゼフ・テ…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/PSR_B1913%2B16"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高11.5℃ / 最低2.0℃。いまは3.7℃。",
+   "body": "小雨。最高12.3℃ / 最低1.7℃。いまは1.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
+   "tag": "HN",
+   "title": "You probably want to train your own decision model",
+   "body": "124ポイント / コメント27件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51009503"
+  },
+  {
+   "tag": "HN",
+   "title": "Tell HN: Upvote interesting stories on /newest",
+   "body": "193ポイント / コメント23件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51008888"
+  },
+  {
+   "tag": "HN",
+   "title": "Blood – Programming Language",
+   "body": "156ポイント / コメント53件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51013015"
+  },
+  {
    "tag": "WIKI",
-   "title": "ボラジン (ステロイド)",
-   "body": "ボラジン または、2α-メチル-5α-アンドロスタン-17β-オール-3-オンアジン は、ジヒドロテストステロン (DHT) 類に属する合成アンドロゲン/アナボリックステロイド (A…",
+   "title": "DOBERMAN INFINITY",
+   "body": "DOBERMAN INFINITY（ドーベルマン・インフィニティ）は、日本のヒップホップグループ。LDH JAPAN所属。レーベルはLDH Records。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%A9%E3%82%B8%E3%83%B3_(%E3%82%B9%E3%83%86%E3%83%AD%E3%82%A4%E3%83%89)"
+   "url": "https://ja.wikipedia.org/wiki/DOBERMAN_INFINITY"
+  },
+  {
+   "tag": "WIKI",
+   "title": "Arrows (携帯電話)",
+   "body": "arrows（アローズ）は、2011年からFCNT（旧・富士通コネクテッドテクノロジーズ←富士通モバイルコミュニケーションズ←富士通東芝モバイルコミュニケーションズ←富士通）が展開し…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/Arrows_(%E6%90%BA%E5%B8%AF%E9%9B%BB%E8%A9%B1)"
   }
  ]
 }
