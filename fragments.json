@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-23T11:27:14+09:00",
+ "generated_at": "2026-12-23T19:12:42+09:00",
  "items": [
   {
-   "tag": "WIKI",
-   "title": "ストロム・サーモンド",
-   "body": "ジェームズ・ストロム・サーモンド は、アメリカ合衆国の政治家。第103代サウスカロライナ州知事、サウスカロライナ州選出連邦上院議員を歴任した。右派で、人種差別主義を支持した議員として…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%A0%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89"
-  },
-  {
-   "tag": "天気",
-   "title": "東京 きょう",
-   "body": "小雨。最高12.3℃ / 最低1.6℃。いまは9.4℃。",
-   "src": "open-meteo.com",
-   "url": "https://open-meteo.com/"
+   "tag": "HN",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "body": "93ポイント / コメント17件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51019938"
   },
   {
    "tag": "HN",
-   "title": "A woman who mapped the moon",
-   "body": "51ポイント / コメント3件。",
+   "title": "Microsoft's 1.4B Buildings",
+   "body": "51ポイント / コメント9件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51016173"
+   "url": "https://news.ycombinator.com/item?id=51019777"
   },
   {
    "tag": "WIKI",
-   "title": "観音寺競輪場",
-   "body": "観音寺競輪場（かんおんじけいりんじょう）は、香川県観音寺市にかつて存在した競輪場で、2012年3月7日に開催廃止となった。廃止時の施設所有および主催は観音寺市で実施は日本自転車競技会…",
+   "title": "ルナー・パスファインダー",
+   "body": "ルナー・パスファインダー はイギリスのサリー・サテライト・テクノロジーによる月周回衛星。月版の通信衛星として機能する。ルナー・パスファインダーはファイアフライ・エアロスペースの月探査…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA%E7%AB%B6%E8%BC%AA%E5%A0%B4"
-  },
-  {
-   "tag": "HN",
-   "title": "An update on OpenAI's approach to safety cases",
-   "body": "53ポイント / コメント12件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51015090"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%8A%E3%83%BC%E3%83%BB%E3%83%91%E3%82%B9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%80%E3%83%BC"
   },
   {
    "tag": "HN",
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs o…",
-   "body": "141ポイント / コメント13件。",
+   "body": "521ポイント / コメント56件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=51016411"
+  },
+  {
+   "tag": "天気",
+   "title": "東京 きょう",
+   "body": "小雨。最高11.6℃ / 最低1.6℃。いまは8.4℃。",
+   "src": "open-meteo.com",
+   "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "WIKI",
+   "title": "スーパータイガー (2代目)",
+   "body": "スーパータイガー は、日本の覆面レスラー。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%BF%E3%82%A4%E3%82%AC%E3%83%BC_(2%E4%BB%A3%E7%9B%AE)"
   }
  ]
 }
