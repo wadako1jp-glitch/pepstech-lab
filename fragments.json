@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-23T07:01:25+09:00",
+ "generated_at": "2026-12-23T11:27:14+09:00",
  "items": [
+  {
+   "tag": "WIKI",
+   "title": "ストロム・サーモンド",
+   "body": "ジェームズ・ストロム・サーモンド は、アメリカ合衆国の政治家。第103代サウスカロライナ州知事、サウスカロライナ州選出連邦上院議員を歴任した。右派で、人種差別主義を支持した議員として…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%A0%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "小雨。最高12.3℃ / 最低1.7℃。いまは1.7℃。",
+   "body": "小雨。最高12.3℃ / 最低1.6℃。いまは9.4℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "You probably want to train your own decision model",
-   "body": "124ポイント / コメント27件。",
+   "title": "A woman who mapped the moon",
+   "body": "51ポイント / コメント3件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51009503"
-  },
-  {
-   "tag": "HN",
-   "title": "Tell HN: Upvote interesting stories on /newest",
-   "body": "193ポイント / コメント23件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51008888"
-  },
-  {
-   "tag": "HN",
-   "title": "Blood – Programming Language",
-   "body": "156ポイント / コメント53件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51013015"
+   "url": "https://news.ycombinator.com/item?id=51016173"
   },
   {
    "tag": "WIKI",
-   "title": "DOBERMAN INFINITY",
-   "body": "DOBERMAN INFINITY（ドーベルマン・インフィニティ）は、日本のヒップホップグループ。LDH JAPAN所属。レーベルはLDH Records。",
+   "title": "観音寺競輪場",
+   "body": "観音寺競輪場（かんおんじけいりんじょう）は、香川県観音寺市にかつて存在した競輪場で、2012年3月7日に開催廃止となった。廃止時の施設所有および主催は観音寺市で実施は日本自転車競技会…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/DOBERMAN_INFINITY"
+   "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA%E7%AB%B6%E8%BC%AA%E5%A0%B4"
   },
   {
-   "tag": "WIKI",
-   "title": "Arrows (携帯電話)",
-   "body": "arrows（アローズ）は、2011年からFCNT（旧・富士通コネクテッドテクノロジーズ←富士通モバイルコミュニケーションズ←富士通東芝モバイルコミュニケーションズ←富士通）が展開し…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/Arrows_(%E6%90%BA%E5%B8%AF%E9%9B%BB%E8%A9%B1)"
+   "tag": "HN",
+   "title": "An update on OpenAI's approach to safety cases",
+   "body": "53ポイント / コメント12件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51015090"
+  },
+  {
+   "tag": "HN",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs o…",
+   "body": "141ポイント / コメント13件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51016411"
   }
  ]
 }
