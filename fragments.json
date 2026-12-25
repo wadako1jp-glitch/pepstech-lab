@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-25T08:29:36+09:00",
+ "generated_at": "2026-12-25T15:10:59+09:00",
  "items": [
   {
-   "tag": "HN",
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "body": "165ポイント / コメント66件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51040075"
+   "tag": "WIKI",
+   "title": "瀋陽地下鉄10号線",
+   "body": "瀋陽地下鉄10号線（しんようちかてつ10ごうせん）は、中華人民共和国遼寧省瀋陽市を運行する瀋陽地下鉄の鉄道路線である。ラインカラーは■萌黄色。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E7%80%8B%E9%99%BD%E5%9C%B0%E4%B8%8B%E9%89%8410%E5%8F%B7%E7%B7%9A"
   },
   {
    "tag": "HN",
-   "title": "Cutting files is a broken abstraction",
-   "body": "38ポイント / コメント6件。",
+   "title": "Tell HN: Merry Christmas",
+   "body": "1148ポイント / コメント360件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51021064"
+   "url": "https://news.ycombinator.com/item?id=51039205"
+  },
+  {
+   "tag": "WIKI",
+   "title": "久安寺 (池田市)",
+   "body": "久安寺（きゅうあんじ）は、大阪府池田市伏尾町にある高野山真言宗の寺院。山号は大澤山。本尊は千手観音。境内はあじさいや紅葉の季節になると観光客が多数訪れる。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%AE%89%E5%AF%BA_(%E6%B1%A0%E7%94%B0%E5%B8%82)"
+  },
+  {
+   "tag": "HN",
+   "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+   "body": "71ポイント / コメント22件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51034656"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高6.8℃ / 最低4.3℃。いまは5.0℃。",
+   "body": "小雨。最高6.8℃ / 最低4.0℃。いまは5.2℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "WIKI",
-   "title": "ストーミーカフェ",
-   "body": "ストーミーカフェ は日本の競走馬である。主な勝ち鞍は2004年の札幌2歳ステークス、2005年共同通信杯。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%88%E3%83%BC%E3%83%9F%E3%83%BC%E3%82%AB%E3%83%95%E3%82%A7"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ローゼンベルク (ヴュルテンベルク)",
-   "body": "ローゼンベルク は、ドイツ連邦共和国バーデン＝ヴュルテンベルク州シュトゥットガルト行政管区のオストアルプ郡に属す町村（以下、本項では便宜上「町」と記述する）である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%83%BC%E3%82%BC%E3%83%B3%E3%83%99%E3%83%AB%E3%82%AF_(%E3%83%B4%E3%83%A5%E3%83%AB%E3%83%86%E3%83%B3%E3%83%99%E3%83%AB%E3%82%AF)"
-  },
-  {
    "tag": "HN",
-   "title": "An Ode to Header Files",
-   "body": "90ポイント / コメント63件。",
+   "title": "Cutting files is a broken abstraction",
+   "body": "71ポイント / コメント31件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51041097"
+   "url": "https://news.ycombinator.com/item?id=51021064"
   }
  ]
 }
