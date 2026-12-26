@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-26T14:59:29+09:00",
+ "generated_at": "2026-12-26T22:14:31+09:00",
  "items": [
   {
-   "tag": "WIKI",
-   "title": "イグアラダ",
-   "body": "イグアラダ（Igualada）は、スペイン・カタルーニャ州バルセロナ県のムニシピオ（基礎自治体）。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%B0%E3%82%A2%E3%83%A9%E3%83%80"
+   "tag": "HN",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "body": "200ポイント / コメント127件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51053511"
   },
   {
    "tag": "HN",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL enviro…",
-   "body": "283ポイント / コメント191件。",
+   "title": "Shellvetica",
+   "body": "1462ポイント / コメント168件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51050528"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ムラサキ科",
-   "body": "ムラサキ科（ムラサキか、Boraginaceae）は双子葉植物の科のひとつ。約100属、約2,000種からなる巨大な科であり、灌木、亜灌木または草本で、世界中に分布する。日本には、草…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%A9%E3%82%B5%E3%82%AD%E7%A7%91"
+   "url": "https://news.ycombinator.com/item?id=51025885"
   },
   {
    "tag": "HN",
-   "title": "A V.92 software modem that connects to real modems, plus the BBS",
-   "body": "66ポイント / コメント13件。",
+   "title": "In-browser STM32 bare metal Arduino-like IDE",
+   "body": "58ポイント / コメント8件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51048204"
-  },
-  {
-   "tag": "HN",
-   "title": "The Grug Brained Developer (2022)",
-   "body": "617ポイント / コメント198件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51049398"
+   "url": "https://news.ycombinator.com/item?id=51056331"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "曇り。最高7.0℃ / 最低1.5℃。いまは6.2℃。",
+   "body": "曇り。最高7.0℃ / 最低1.3℃。いまは1.8℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "WIKI",
+   "title": "グリフィスの定理",
+   "body": "グリフィスの定理 は、ジョン・グリフィスにちなんで名付けられた初等幾何学の定理である。三角形の外心を通る直線上の点の垂足円は定点を通る。この点は直線に対するグリフィス点 と呼ばれ、九…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AA%E3%83%95%E3%82%A3%E3%82%B9%E3%81%AE%E5%AE%9A%E7%90%86"
+  },
+  {
+   "tag": "WIKI",
+   "title": "ギブソン (楽器メーカー)",
+   "body": "ギブソン は、アメリカ・テネシー州ナッシュビルに本拠を置く楽器メーカー。主にエレクトリック・ギター、アコースティック・ギターを製造している。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AE%E3%83%96%E3%82%BD%E3%83%B3_(%E6%A5%BD%E5%99%A8%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC)"
   }
  ]
 }
