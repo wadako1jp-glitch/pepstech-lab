@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-27T17:54:35+09:00",
+ "generated_at": "2026-12-28T01:16:00+09:00",
  "items": [
   {
-   "tag": "HN",
-   "title": "OpenAI proves the non-rank part of BSD as well",
-   "body": "10ポイント / コメント2件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51071424"
+   "tag": "WIKI",
+   "title": "草間剛",
+   "body": "草間 剛 は、日本の政治家。自由民主党所属の衆議院議員（2期）、国土交通大臣政務官。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%96%93%E5%89%9B"
   },
   {
    "tag": "WIKI",
-   "title": "玉川寺 (世田谷区)",
-   "body": "玉川寺（ぎょくせんじ）は、東京都世田谷区瀬田四丁目にある日蓮宗の寺院。身延山久遠寺の関東別院である。親師法縁。",
+   "title": "広瀬町 (大分市)",
+   "body": "広瀬町（ひろせまち）は、大分県大分市の地名。現行行政地名は広瀬町一丁目及び広瀬町二丁目。住居表示実施済区域。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E5%AF%BA_(%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA)"
+   "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E7%94%BA_(%E5%A4%A7%E5%88%86%E5%B8%82)"
+  },
+  {
+   "tag": "HN",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job t…",
+   "body": "309ポイント / コメント192件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51072023"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "晴れ。最高7.7℃ / 最低-0.6℃。いまは5.4℃。",
+   "body": "快晴。最高10.0℃ / 最低-0.8℃。いまは1.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Rethinking the Linux desktop as a terminal multiplexer",
-   "body": "75ポイント / コメント37件。",
+   "title": "He was one of the World's most wanted men. So he bought a west Africa…",
+   "body": "120ポイント / コメント48件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51047491"
-  },
-  {
-   "tag": "WIKI",
-   "title": "アメリカ輸送軍",
-   "body": "アメリカ輸送軍 は、アメリカ軍における統合軍（機能別統合軍）の1つ。1987年に創設された組織で、イリノイ州のスコット空軍基地に司令部を置く。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E8%BC%B8%E9%80%81%E8%BB%8D"
+   "url": "https://news.ycombinator.com/item?id=51072509"
   },
   {
    "tag": "HN",
-   "title": "C/C++: Faster Than Light Compiler",
-   "body": "155ポイント / コメント133件。",
+   "title": "Dither is a programming language for creative coding",
+   "body": "146ポイント / コメント36件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51066178"
+   "url": "https://news.ycombinator.com/item?id=51070142"
   }
  ]
 }
