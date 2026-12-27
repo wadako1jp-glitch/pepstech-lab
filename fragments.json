@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-27T10:34:50+09:00",
+ "generated_at": "2026-12-27T17:54:35+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "body": "181ポイント / コメント195件。",
+   "title": "OpenAI proves the non-rank part of BSD as well",
+   "body": "10ポイント / コメント2件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51058031"
-  },
-  {
-   "tag": "HN",
-   "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-   "body": "68ポイント / コメント18件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51054650"
+   "url": "https://news.ycombinator.com/item?id=51071424"
   },
   {
    "tag": "WIKI",
-   "title": "カールトン・キューズ",
-   "body": "アーサー・カールトン・キューズ は、アメリカ合衆国の脚本家、プロデューサーである。アメリカ合衆国のテレビシリーズ『LOST』のプロデューサーの1人として知られ、2010年には『タイム…",
+   "title": "玉川寺 (世田谷区)",
+   "body": "玉川寺（ぎょくせんじ）は、東京都世田谷区瀬田四丁目にある日蓮宗の寺院。身延山久遠寺の関東別院である。親師法縁。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%88%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%BA"
-  },
-  {
-   "tag": "WIKI",
-   "title": "十二神社 (天理市)",
-   "body": "十二神社（じゅうにじんじゃ）は、奈良県天理市にある神社である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E7%A5%9E%E7%A4%BE_(%E5%A4%A9%E7%90%86%E5%B8%82)"
-  },
-  {
-   "tag": "HN",
-   "title": "Pill designed to remove radioactive metals well tolerated in first hu…",
-   "body": "251ポイント / コメント58件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51055663"
+   "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E5%AF%BA_(%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA)"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "晴れ。最高8.2℃ / 最低-0.6℃。いまは3.4℃。",
+   "body": "晴れ。最高7.7℃ / 最低-0.6℃。いまは5.4℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
+  },
+  {
+   "tag": "HN",
+   "title": "Rethinking the Linux desktop as a terminal multiplexer",
+   "body": "75ポイント / コメント37件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51047491"
+  },
+  {
+   "tag": "WIKI",
+   "title": "アメリカ輸送軍",
+   "body": "アメリカ輸送軍 は、アメリカ軍における統合軍（機能別統合軍）の1つ。1987年に創設された組織で、イリノイ州のスコット空軍基地に司令部を置く。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E8%BC%B8%E9%80%81%E8%BB%8D"
+  },
+  {
+   "tag": "HN",
+   "title": "C/C++: Faster Than Light Compiler",
+   "body": "155ポイント / コメント133件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51066178"
   }
  ]
 }
