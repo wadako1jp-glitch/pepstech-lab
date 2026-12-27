@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-27T06:55:37+09:00",
+ "generated_at": "2026-12-27T10:34:50+09:00",
  "items": [
-  {
-   "tag": "WIKI",
-   "title": "フリン・ダウンズ",
-   "body": "フリン・ダウンズ は、イングランドのエセックス州ブレントウッド出身のプロサッカー選手。EFLチャンピオンシップのサウサンプトンFC所属。ポジションはミッドフィールダー。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%B3%E3%83%BB%E3%83%80%E3%82%A6%E3%83%B3%E3%82%BA"
-  },
-  {
-   "tag": "HN",
-   "title": "If using Opus 5.6, check your projects and skills with a different pr…",
-   "body": "440ポイント / コメント211件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51062162"
-  },
-  {
-   "tag": "天気",
-   "title": "東京 きょう",
-   "body": "晴れ。最高7.2℃ / 最低-0.8℃。いまは-0.7℃。",
-   "src": "open-meteo.com",
-   "url": "https://open-meteo.com/"
-  },
   {
    "tag": "HN",
    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "body": "155ポイント / コメント177件。",
+   "body": "181ポイント / コメント195件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=51058031"
   },
   {
    "tag": "HN",
-   "title": "Simpler, Faster, Alternative to Nix",
-   "body": "285ポイント / コメント141件。",
+   "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+   "body": "68ポイント / コメント18件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51060641"
+   "url": "https://news.ycombinator.com/item?id=51054650"
   },
   {
    "tag": "WIKI",
-   "title": "ジョン・リギンズ (宣教師)",
-   "body": "ジョン・リギンズ は、米国聖公会から派遣されたプロテスタントの宣教師。チャニング・ウィリアムズとともに日本における最初のプロテスタント宣教師とされている。漢名、林約翰。 長崎で初代米…",
+   "title": "カールトン・キューズ",
+   "body": "アーサー・カールトン・キューズ は、アメリカ合衆国の脚本家、プロデューサーである。アメリカ合衆国のテレビシリーズ『LOST』のプロデューサーの1人として知られ、2010年には『タイム…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AA%E3%82%AE%E3%83%B3%E3%82%BA_(%E5%AE%A3%E6%95%99%E5%B8%AB)"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%83%AB%E3%83%88%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%BA"
+  },
+  {
+   "tag": "WIKI",
+   "title": "十二神社 (天理市)",
+   "body": "十二神社（じゅうにじんじゃ）は、奈良県天理市にある神社である。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E7%A5%9E%E7%A4%BE_(%E5%A4%A9%E7%90%86%E5%B8%82)"
+  },
+  {
+   "tag": "HN",
+   "title": "Pill designed to remove radioactive metals well tolerated in first hu…",
+   "body": "251ポイント / コメント58件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51055663"
+  },
+  {
+   "tag": "天気",
+   "title": "東京 きょう",
+   "body": "晴れ。最高8.2℃ / 最低-0.6℃。いまは3.4℃。",
+   "src": "open-meteo.com",
+   "url": "https://open-meteo.com/"
   }
  ]
 }
