@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-28T05:46:40+09:00",
+ "generated_at": "2026-12-28T10:13:54+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "Full Birch and Swinnerton-Dyer Conjecture",
-   "body": "95ポイント / コメント26件。",
+   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+   "body": "125ポイント / コメント38件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51072320"
-  },
-  {
-   "tag": "HN",
-   "title": "You Had No Taste Before AI",
-   "body": "10ポイント / コメント0件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51077529"
+   "url": "https://news.ycombinator.com/item?id=51036693"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "快晴。最高10.0℃ / 最低-1.0℃。いまは-0.5℃。",
+   "body": "快晴。最高10.0℃ / 最低-0.5℃。いまは4.5℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "New Collision Attacks on SHA-512",
-   "body": "460ポイント / コメント151件。",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "body": "996ポイント / コメント463件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51072633"
+   "url": "https://news.ycombinator.com/item?id=51074546"
   },
   {
    "tag": "WIKI",
-   "title": "国道4号線 (韓国)",
-   "body": "国道4号線(國道第四號仁川江陵線、ハングル: 국도 제4호선)は全北特別自治道群山市沃島面から慶尚北道慶州市甘浦邑を連結している総延長417.9 kmの距離である大韓民国の一般国道で…",
+   "title": "狂人日記 (魯迅の小説)",
+   "body": "『狂人日記』（きょうじんにっき）は、中国の作家、魯迅によって1918年に雑誌『新青年』に発表された短編小説。38歳であった魯迅の処女作である。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%81%934%E5%8F%B7%E7%B7%9A_(%E9%9F%93%E5%9B%BD)"
+   "url": "https://ja.wikipedia.org/wiki/%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98_(%E9%AD%AF%E8%BF%85%E3%81%AE%E5%B0%8F%E8%AA%AC)"
   },
   {
    "tag": "WIKI",
-   "title": "与吉",
-   "body": "与吉 はチタンを使う立体彫刻家である。",
+   "title": "エステバン・パレデス",
+   "body": "エステバン・エフライン・パレデス・キンタニージャ は、チリ・サンティアゴ出身の元プロサッカー選手。元チリ代表。現役時代のポジションは、フォワード。愛称は「ヌクド・パニエリ(チリ語で百…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E5%90%89"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%86%E3%83%90%E3%83%B3%E3%83%BB%E3%83%91%E3%83%AC%E3%83%87%E3%82%B9"
+  },
+  {
+   "tag": "HN",
+   "title": "Dither is a programming language for creative coding",
+   "body": "191ポイント / コメント49件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51070142"
   }
  ]
 }
