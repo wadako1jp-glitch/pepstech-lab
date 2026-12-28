@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-28T10:13:54+09:00",
+ "generated_at": "2026-12-28T17:17:25+09:00",
  "items": [
-  {
-   "tag": "HN",
-   "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-   "body": "125ポイント / コメント38件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51036693"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "快晴。最高10.0℃ / 最低-0.5℃。いまは4.5℃。",
+   "body": "快晴。最高9.7℃ / 最低-0.5℃。いまは7.9℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "Pulling Up the Ladder, Locking Down the Future",
-   "body": "996ポイント / コメント463件。",
+   "title": "Pulling up the ladder, locking down the future",
+   "body": "1396ポイント / コメント606件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=51074546"
   },
   {
-   "tag": "WIKI",
-   "title": "狂人日記 (魯迅の小説)",
-   "body": "『狂人日記』（きょうじんにっき）は、中国の作家、魯迅によって1918年に雑誌『新青年』に発表された短編小説。38歳であった魯迅の処女作である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98_(%E9%AD%AF%E8%BF%85%E3%81%AE%E5%B0%8F%E8%AA%AC)"
+   "tag": "HN",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "body": "553ポイント / コメント99件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51075712"
   },
   {
    "tag": "WIKI",
-   "title": "エステバン・パレデス",
-   "body": "エステバン・エフライン・パレデス・キンタニージャ は、チリ・サンティアゴ出身の元プロサッカー選手。元チリ代表。現役時代のポジションは、フォワード。愛称は「ヌクド・パニエリ(チリ語で百…",
+   "title": "ザクセン大管区",
+   "body": "ザクセン大管区 は、国民社会主義ドイツ労働者党（ナチ党）の設置した大管区の一つである。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%B9%E3%83%86%E3%83%90%E3%83%B3%E3%83%BB%E3%83%91%E3%83%AC%E3%83%87%E3%82%B9"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B6%E3%82%AF%E3%82%BB%E3%83%B3%E5%A4%A7%E7%AE%A1%E5%8C%BA"
+  },
+  {
+   "tag": "WIKI",
+   "title": "フレディ・クルーガー",
+   "body": "フレディ・クルーガー は、ホラー映画『エルム街の悪夢』シリーズの登場人物。フレディはニックネームであり、本名はフレデリック・チャールズ・クルーガー。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BB%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%AC%E3%83%BC"
   },
   {
    "tag": "HN",
-   "title": "Dither is a programming language for creative coding",
-   "body": "191ポイント / コメント49件。",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "body": "375ポイント / コメント79件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51070142"
+   "url": "https://news.ycombinator.com/item?id=51073734"
   }
  ]
 }
