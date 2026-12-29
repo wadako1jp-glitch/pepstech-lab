@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-29T20:08:22+09:00",
+ "generated_at": "2026-12-30T03:53:17+09:00",
  "items": [
   {
    "tag": "HN",
-   "title": "Sinclair's Mysterious Japanese Laptop",
-   "body": "22ポイント / コメント2件。",
+   "title": "Building a C++ Build System with C++ Modules Support",
+   "body": "9ポイント / コメント2件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51086682"
+   "url": "https://news.ycombinator.com/item?id=51087680"
+  },
+  {
+   "tag": "HN",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt…",
+   "body": "567ポイント / コメント313件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51102198"
   },
   {
    "tag": "WIKI",
-   "title": "ブライアン・トロティエ",
-   "body": "ブライアン・トロティエ は、カナダ連邦サスカチュワン州バル・マリー生まれの元プロアイスホッケー選手、コーチである。ポジションはセンター。",
+   "title": "智辯学園和歌山小学校・中学校・高等学校",
+   "body": "智辯学園和歌山小学校・中学校・高等学校 は、和歌山県和歌山市冬野にある私立の併設型中高一貫教育校で、中学校および全日制課程普通科高等学校を併設する。また、小学校を併設し、小中高一貫教…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%88%E3%83%AD%E3%83%86%E3%82%A3%E3%82%A8"
+   "url": "https://ja.wikipedia.org/wiki/%E6%99%BA%E8%BE%AF%E5%AD%A6%E5%9C%92%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B0%8F%E5%AD%A6%E6%A0%A1%E3%83%BB%E4%B8%AD%E5%AD%A6%E6%A0%A1%E3%83%BB%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1"
+  },
+  {
+   "tag": "HN",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "body": "1006ポイント / コメント556件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51104011"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "快晴。最高10.9℃ / 最低1.5℃。いまは6.3℃。",
+   "body": "薄曇り。最高9.1℃ / 最低2.0℃。いまは2.9℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "WIKI",
-   "title": "第6王朝 (曖昧さ回避)",
-   "body": "第6王朝は王朝名の一つ。ウルク第6王朝 エジプト第6王朝 バビロン第6王朝(バズ王朝)",
+   "title": "氷川丸",
+   "body": "氷川丸（ひかわまる）は、三菱グループの日本郵船が1930年に竣工させた日本の12,000t級貨客船。北太平洋航路で長らく運航された。2019年時点では、神奈川県横浜市中区の山下公園で…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E7%AC%AC6%E7%8E%8B%E6%9C%9D_(%E6%9B%96%E6%98%A7%E3%81%95%E5%9B%9E%E9%81%BF)"
-  },
-  {
-   "tag": "HN",
-   "title": "What will enter the public domain in 2027?",
-   "body": "476ポイント / コメント155件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51092981"
-  },
-  {
-   "tag": "HN",
-   "title": "Milk and Cookies: An Abstract Algebra",
-   "body": "38ポイント / コメント2件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51084377"
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E5%B7%9D%E4%B8%B8"
   }
  ]
 }
