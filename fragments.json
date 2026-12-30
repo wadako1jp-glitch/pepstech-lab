@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-30T09:44:31+09:00",
+ "generated_at": "2026-12-30T16:57:48+09:00",
  "items": [
   {
-   "tag": "HN",
-   "title": "Happy 17th Birthday to Krebsonsecurity.com",
-   "body": "64ポイント / コメント1件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51111927"
+   "tag": "WIKI",
+   "title": "トイヴォ・クーラ",
+   "body": "トイヴォ・ティモテウス・クーラ は、フィンランドの作曲家・指揮者。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A4%E3%83%B4%E3%82%A9%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%A9"
   },
   {
    "tag": "HN",
-   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in pr…",
-   "body": "87ポイント / コメント31件。",
+   "title": "Troomi: “Military-grade security” for kids, zero-grade security in pr…",
+   "body": "173ポイント / コメント64件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=51108351"
   },
   {
+   "tag": "WIKI",
+   "title": "カーゴルックス航空",
+   "body": "カーゴルックス航空 は、ヨーロッパのルクセンブルク大公国を拠点とする国際貨物航空会社である。発音は「カーゴラックス」「カーゴラクス」ともいう。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%82%B4%E3%83%AB%E3%83%83%E3%82%AF%E3%82%B9%E8%88%AA%E7%A9%BA"
+  },
+  {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "薄曇り。最高9.2℃ / 最低2.5℃。いまは5.5℃。",
+   "body": "晴れ。最高9.5℃ / 最低2.5℃。いまは8.0℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "1700 rave tapes uploaded to the Internet Archive",
-   "body": "335ポイント / コメント109件。",
+   "title": "Building a Statically Typed Shell",
+   "body": "56ポイント / コメント14件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51104263"
+   "url": "https://news.ycombinator.com/item?id=51103200"
   },
   {
-   "tag": "WIKI",
-   "title": "内堀雅雄",
-   "body": "内堀 雅雄 は、日本の政治家、自治・総務官僚。福島県知事（公選第20・21・22・23代）、復興庁復興推進委員会委員、会津鉄道取締役会長。元福島県副知事。無所属。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%A0%80%E9%9B%85%E9%9B%84"
-  },
-  {
-   "tag": "WIKI",
-   "title": "桂伸乃介",
-   "body": "桂 伸乃介 は、落語家。落語芸術協会に所属していた。本名∶傳川 博。出囃子は『越後獅子前弾き』。紋は『丸に蔦』または『結三柏』。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%A1%82%E4%BC%B8%E4%B9%83%E4%BB%8B"
+   "tag": "HN",
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "body": "136ポイント / コメント25件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51098506"
   }
  ]
 }
