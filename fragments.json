@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-31T01:12:03+09:00",
+ "generated_at": "2026-12-31T07:09:43+09:00",
  "items": [
+  {
+   "tag": "WIKI",
+   "title": "金井為一郎",
+   "body": "金井 為一郎 は、日本の牧師。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E4%BA%95%E7%82%BA%E4%B8%80%E9%83%8E"
+  },
+  {
+   "tag": "HN",
+   "title": "A list of websites that are closed for the holidays",
+   "body": "351ポイント / コメント211件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51117176"
+  },
+  {
+   "tag": "HN",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "body": "3ポイント / コメント0件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51125003"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高9.5℃ / 最低2.5℃。いまは3.7℃。",
+   "body": "雨。最高9.6℃ / 最低2.7℃。いまは2.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "WIKI",
-   "title": "清水邦広",
-   "body": "清水 邦広 は、日本の元男子バレーボール選手。元日本代表。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E9%82%A6%E5%BA%83"
-  },
-  {
    "tag": "HN",
-   "title": "A £6 radar motion sensor that detects people through a closed door",
-   "body": "192ポイント / コメント47件。",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "body": "147ポイント / コメント45件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51098506"
+   "url": "https://news.ycombinator.com/item?id=51076195"
   },
   {
    "tag": "WIKI",
-   "title": "今宿大塚古墳",
-   "body": "今宿大塚古墳（いまじゅくおおつかこふん）は、福岡県福岡市西区にある古墳。",
+   "title": "長生村",
+   "body": "長生村（ちょうせいむら）は、千葉県の東部に位置し、長生郡に属する村。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AE%BF%E5%A4%A7%E5%A1%9A%E5%8F%A4%E5%A2%B3"
-  },
-  {
-   "tag": "HN",
-   "title": "Europe's Electricity, Live",
-   "body": "842ポイント / コメント391件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51106419"
-  },
-  {
-   "tag": "HN",
-   "title": "Ttf.wtf – Lying with Ligatures",
-   "body": "92ポイント / コメント43件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51073518"
+   "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%94%9F%E6%9D%91"
   }
  ]
 }
