@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-30T16:57:48+09:00",
+ "generated_at": "2026-12-31T01:12:03+09:00",
  "items": [
-  {
-   "tag": "WIKI",
-   "title": "トイヴォ・クーラ",
-   "body": "トイヴォ・ティモテウス・クーラ は、フィンランドの作曲家・指揮者。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A4%E3%83%B4%E3%82%A9%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%A9"
-  },
-  {
-   "tag": "HN",
-   "title": "Troomi: “Military-grade security” for kids, zero-grade security in pr…",
-   "body": "173ポイント / コメント64件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51108351"
-  },
-  {
-   "tag": "WIKI",
-   "title": "カーゴルックス航空",
-   "body": "カーゴルックス航空 は、ヨーロッパのルクセンブルク大公国を拠点とする国際貨物航空会社である。発音は「カーゴラックス」「カーゴラクス」ともいう。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%BC%E3%82%B4%E3%83%AB%E3%83%83%E3%82%AF%E3%82%B9%E8%88%AA%E7%A9%BA"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "晴れ。最高9.5℃ / 最低2.5℃。いまは8.0℃。",
+   "body": "雨。最高9.5℃ / 最低2.5℃。いまは3.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "HN",
-   "title": "Building a Statically Typed Shell",
-   "body": "56ポイント / コメント14件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51103200"
+   "tag": "WIKI",
+   "title": "清水邦広",
+   "body": "清水 邦広 は、日本の元男子バレーボール選手。元日本代表。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E9%82%A6%E5%BA%83"
   },
   {
    "tag": "HN",
    "title": "A £6 radar motion sensor that detects people through a closed door",
-   "body": "136ポイント / コメント25件。",
+   "body": "192ポイント / コメント47件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=51098506"
+  },
+  {
+   "tag": "WIKI",
+   "title": "今宿大塚古墳",
+   "body": "今宿大塚古墳（いまじゅくおおつかこふん）は、福岡県福岡市西区にある古墳。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%AE%BF%E5%A4%A7%E5%A1%9A%E5%8F%A4%E5%A2%B3"
+  },
+  {
+   "tag": "HN",
+   "title": "Europe's Electricity, Live",
+   "body": "842ポイント / コメント391件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51106419"
+  },
+  {
+   "tag": "HN",
+   "title": "Ttf.wtf – Lying with Ligatures",
+   "body": "92ポイント / コメント43件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51073518"
   }
  ]
 }
