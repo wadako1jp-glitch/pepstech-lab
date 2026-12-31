@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-31T20:05:19+09:00",
+ "generated_at": "2027-01-01T03:49:59+09:00",
  "items": [
-  {
-   "tag": "HN",
-   "title": "Shrooms.md – recreational drugs for your agent",
-   "body": "590ポイント / コメント174件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51120843"
-  },
-  {
-   "tag": "HN",
-   "title": "Ladybird is now available for Windows",
-   "body": "1167ポイント / コメント541件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51120999"
-  },
-  {
-   "tag": "HN",
-   "title": "RSS is the modern web at a more sensible pace",
-   "body": "425ポイント / コメント172件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51123718"
-  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "強い霧雨。最高7.8℃ / 最低2.4℃。いまは5.2℃。",
+   "body": "霧雨。最高14.6℃ / 最低1.1℃。いまは4.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "WIKI",
-   "title": "野村ホールディングス",
-   "body": "野村ホールディングス株式会社 は、東京都中央区日本橋に本社を置く野村グループの金融持株会社である。日本最大手の証券会社である野村證券などを子会社に持つ野村グループの中核企業である。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%9D%91%E3%83%9B%E3%83%BC%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B9"
+   "tag": "HN",
+   "title": "JD.com to train 100k engineers to run robots remotely",
+   "body": "81ポイント / コメント80件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51119503"
   },
   {
    "tag": "WIKI",
-   "title": "十国峠十国鋼索線",
-   "body": "十国鋼索線（じゅっこくこうさくせん）は、静岡県田方郡函南町の十国峠山麓駅から十国峠山頂駅間を結ぶ、十国峠株式会社が運営するケーブルカー路線である。「十国峠パノラマケーブルカー」あるい…",
+   "title": "新川 (香川県)",
+   "body": "新川（しんかわ）は、香川県木田郡三木町から高松市東部を流れる新川水系の本流で、二級河川。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%9B%BD%E5%B3%A0%E5%8D%81%E5%9B%BD%E9%8B%BC%E7%B4%A2%E7%B7%9A"
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+  },
+  {
+   "tag": "HN",
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a V…",
+   "body": "74ポイント / コメント51件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51103500"
+  },
+  {
+   "tag": "WIKI",
+   "title": "アリスター・カミング",
+   "body": "アリスター・ヘンリー・カミング はカナダの言語学者、トロント大学の名誉教授。1980年代の第二言語での作文プロセスの初期の研究、第一言語から第二言語へのライティングスキルの移行の確立…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%9F%E3%83%B3%E3%82%B0"
+  },
+  {
+   "tag": "HN",
+   "title": "Tell HN: Happy New Year",
+   "body": "526ポイント / コメント195件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51130763"
   }
  ]
 }
