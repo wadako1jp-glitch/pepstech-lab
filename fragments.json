@@ -1,47 +1,47 @@
 {
- "generated_at": "2026-12-31T07:09:43+09:00",
+ "generated_at": "2026-12-31T11:46:56+09:00",
  "items": [
   {
    "tag": "WIKI",
-   "title": "金井為一郎",
-   "body": "金井 為一郎 は、日本の牧師。",
+   "title": "浅野貴博",
+   "body": "浅野 貴博 は、日本の政治家。自由民主党所属の北海道議会議員（3期）。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E4%BA%95%E7%82%BA%E4%B8%80%E9%83%8E"
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E9%87%8E%E8%B2%B4%E5%8D%9A"
   },
   {
    "tag": "HN",
-   "title": "A list of websites that are closed for the holidays",
-   "body": "351ポイント / コメント211件。",
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "body": "48ポイント / コメント13件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51117176"
-  },
-  {
-   "tag": "HN",
-   "title": "Cryptography's Main-Character-Syndrome Problem",
-   "body": "3ポイント / コメント0件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51125003"
+   "url": "https://news.ycombinator.com/item?id=51122603"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "雨。最高9.6℃ / 最低2.7℃。いまは2.7℃。",
+   "body": "雨。最高8.5℃ / 最低2.4℃。いまは7.4℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "HN",
-   "title": "ARMing Java: digging into an obscure hardware JVM",
-   "body": "147ポイント / コメント45件。",
+   "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+   "body": "20ポイント / コメント13件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51076195"
+   "url": "https://news.ycombinator.com/item?id=51103003"
+  },
+  {
+   "tag": "HN",
+   "title": "Ladybird is now available for Windows",
+   "body": "953ポイント / コメント459件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51120999"
   },
   {
    "tag": "WIKI",
-   "title": "長生村",
-   "body": "長生村（ちょうせいむら）は、千葉県の東部に位置し、長生郡に属する村。",
+   "title": "2-アラキドノイルグリセロール",
+   "body": "2-アラキドノイルグリセロールとは、内因性カンナビノイドのひとつ。グリセロールの2位にアラキドン酸がエステル結合した構造をしている。アラキドン酸を側鎖に含むトリグリセリドやホスファチ…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E7%94%9F%E6%9D%91"
+   "url": "https://ja.wikipedia.org/wiki/2-%E3%82%A2%E3%83%A9%E3%82%AD%E3%83%89%E3%83%8E%E3%82%A4%E3%83%AB%E3%82%B0%E3%83%AA%E3%82%BB%E3%83%AD%E3%83%BC%E3%83%AB"
   }
  ]
 }
