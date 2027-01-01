@@ -14,7 +14,7 @@ button{font:inherit;color:inherit;border-radius:12px;border:1px solid #444;backg
 .row{display:flex;gap:10px;margin:10px 0}.row button{flex:1}
 .on{background:#6b4e16;border-color:#d9a441}
 #msg{min-height:3em;color:#d9c995}
-meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9ad8f}
+#tip{min-height:4.5em;color:#b9ad8f;border-left:3px solid #6b4e16;padding-left:12px}#tip:empty{visibility:hidden}meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9ad8f}
 </style>
 </head>
 <body>
@@ -22,6 +22,7 @@ meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9a
 <button id="tap" type="button"><span id="n">0</span>タップでも数えられる</button>
 <div class="row"><button id="undo" type="button">1回戻す</button><button id="reset" type="button">カウントを0に</button></div>
 <div class="row"><button id="mic" type="button">鐘を聞いて数える</button></div>
+<p id="tip"></p>
 <meter id="lv" min="-80" max="0" value="-80"></meter>
 <p id="msg" role="status">2秒以上、同じ高さで響く音だけ数える。</p>
 </main>
@@ -55,6 +56,23 @@ let S={c:0};
 try{S.c=parseInt(localStorage.getItem('count'),10)||0;}catch(e){}
 let stream,ctx,timer,cap=null,env=0,armed=0;
 const say=t=>$('msg').textContent=t;
+// 鐘と判断しなかった時の余計な話。15秒は同じ話を出しておく
+const TIPS=[
+  '108は煩悩の数、という説が有名。ほかにも説がある。',
+  '四苦八苦説:4×9と8×9を足すと108。だいぶ力技。',
+  '12か月+二十四節気+七十二候=108。1年まるごと説もある。',
+  '107回を大晦日に撞き、最後の1回を年明けに撞く習わしがある。',
+  '除夜の鐘は中国の宋の時代の禅寺が起源とされる。',
+  '戦時中は金属供出で、多くのお寺の鐘が姿を消した。',
+  '希望者全員が撞けるお寺では、108回を超えることもある。',
+  '今のは鐘ではなかった。あなたの煩悩かもしれない。'
+];
+let tipAt=-1e9,tipNo=Math.floor(Math.random()*TIPS.length);
+function tip(){
+  if(performance.now()-tipAt<15000)return;
+  tipAt=performance.now();$('tip').textContent='ちなみに:'+TIPS[tipNo++%TIPS.length];
+}
+const skip=t=>{say(t);tip()};
 function draw(){
   $('n').textContent=S.c;
   try{localStorage.setItem('count',S.c);}catch(e){}
@@ -94,15 +112,15 @@ function listen(db,fine,hz,now){
   fine.getFloatFrequencyData(db);
   if(!cap.pk){
     cap.pk=peaks(db,hz);
-    if(!cap.pk.length){cap=null;say('響きがないので無視した。');return}
+    if(!cap.pk.length){cap=null;skip('響きがないので無視した。');return}
     cap.first=power(db,cap.pk);return;
   }
   cap.n++;if(holds(db,cap.pk))cap.ok++;
   cap.end=power(db,cap.pk);
-  if(dt>=600&&cap.ok/cap.n<0.5){cap=null;say('鐘ではないと判断した。');return}
+  if(dt>=600&&cap.ok/cap.n<0.5){cap=null;skip('鐘ではないと判断した。');return}
   if(dt<1600)return;
   const drop=cap.first-cap.end,bell=cap.ok/cap.n>=0.85&&drop>0.5&&drop<30;
-  if(bell){ring={pk:cap.pk,hist:[],last:cap.t,lost:0};add();say('鐘を数えた。')}else say('鐘ではないと判断した。');
+  if(bell){ring={pk:cap.pk,hist:[],last:cap.t,lost:0};add();say('鐘を数えた。')}else skip('鐘ではないと判断した。');
   cap=null;
 }
 function follow(db,fine,level,now){
