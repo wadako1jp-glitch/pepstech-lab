@@ -24,8 +24,6 @@ meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9a
 <div class="row"><button id="mic" type="button">鐘を聞いて数える</button></div>
 <meter id="lv" min="-80" max="0" value="-80"></meter>
 <p id="msg" role="status">2秒以上、同じ高さで響く音だけ数える。</p>
-<label>一度数えたら休む時間 <span id="gapv"></span><input id="gap" type="range" min="2" max="20" step="1" value="6"></label>
-<label>拾う音の大きさ(これ以上) <span id="minv"></span><input id="min" type="range" min="-70" max="-10" step="1" value="-45"></label>
 </main>
 <script>
 // 周りより突き出た周波数(響きの柱)を強い順に最大4本探す。80Hz〜4kHz
@@ -49,13 +47,15 @@ function holds(db,pk){
 const power=(db,pk)=>10*Math.log10(pk.reduce((s,i)=>s+Math.pow(10,Math.max(db[i-1],db[i],db[i+1])/10),0)+1e-12);
 
 const $=id=>document.getElementById(id);
-let S={c:0,gap:6,min:-45};
-try{S.c=parseInt(localStorage.getItem('count'),10)||0;Object.assign(S,JSON.parse(localStorage.getItem('bell2')||'{}'))}catch(e){}
+// 一度数えたら6秒休む。-60dB未満は無音とみなし、それ以上は周りより急に大きくなった音を拾う
+const GAP=6000,FLOOR=-60;
+let S={c:0};
+try{S.c=parseInt(localStorage.getItem('count'),10)||0;}catch(e){}
 let stream,ctx,timer,cap=null,last=-1e9,env=0,armed=0;
 const say=t=>$('msg').textContent=t;
 function draw(){
-  $('n').textContent=S.c;$('gapv').textContent=S.gap+'秒';$('minv').textContent=S.min+'dB';
-  try{localStorage.setItem('count',S.c);localStorage.setItem('bell2',JSON.stringify({gap:S.gap,min:S.min}))}catch(e){}
+  $('n').textContent=S.c;
+  try{localStorage.setItem('count',S.c);}catch(e){}
 }
 const add=()=>{S.c++;draw();if(navigator.vibrate)navigator.vibrate(30)};
 function stop(){
@@ -80,7 +80,7 @@ async function start(){
     const level=10*Math.log10(wave.reduce((s,v)=>s+v*v,0)/wave.length+1e-10),now=performance.now();
     $('lv').value=level;
     if(cap)listen(db,fine,hz,now);
-    else if(level>S.min&&level>env+6&&now-last>S.gap*1000)cap={t:now,pk:null,n:0,ok:0,first:0,end:0};
+    else if(level>FLOOR&&level>env+6&&now-last>GAP)cap={t:now,pk:null,n:0,ok:0,first:0,end:0};
     env=env*0.9+level*0.1;
   },50);
   $('mic').textContent='聞いてる…(押すと止める)';$('mic').className='on';say('聞いてる。');
@@ -109,7 +109,6 @@ $('reset').onclick=()=>{
   armed=setTimeout(()=>{armed=0;$('reset').textContent='カウントを0に'},3000);
 };
 $('mic').onclick=()=>timer?(stop(),say('止めた。')):start();
-for(const k of ['gap','min']){$(k).value=S[k];$(k).oninput=e=>{S[k]=+e.target.value;draw()}}
 draw();
 </script>
 </body>
