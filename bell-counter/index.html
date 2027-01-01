@@ -47,11 +47,13 @@ function holds(db,pk){
 const power=(db,pk)=>10*Math.log10(pk.reduce((s,i)=>s+Math.pow(10,Math.max(db[i-1],db[i],db[i+1])/10),0)+1e-12);
 
 const $=id=>document.getElementById(id);
-// 一度数えたら6秒休む。-60dB未満は無音とみなし、それ以上は周りより急に大きくなった音を拾う
-const GAP=6000,FLOOR=-60;
+// -60dB未満は無音。最初の一撞きは1.6秒聞いて鐘か確かめる。
+// 鳴っている間は、同じ響きの柱が2本以上跳ね上がったら次の一撞き(間隔の設定はない)
+const FLOOR=-60;
+let ring=null;
 let S={c:0};
 try{S.c=parseInt(localStorage.getItem('count'),10)||0;}catch(e){}
-let stream,ctx,timer,cap=null,last=-1e9,env=0,armed=0;
+let stream,ctx,timer,cap=null,env=0,armed=0;
 const say=t=>$('msg').textContent=t;
 function draw(){
   $('n').textContent=S.c;
@@ -74,13 +76,14 @@ async function start(){
   an.fftSize=2048;fine.fftSize=8192;fine.smoothingTimeConstant=0;
   src.connect(an);src.connect(fine);
   const wave=new Float32Array(2048),db=new Float32Array(fine.frequencyBinCount),hz=ctx.sampleRate/8192;
-  env=0;
+  env=0;ring=null;
   timer=setInterval(()=>{
     an.getFloatTimeDomainData(wave);
     const level=10*Math.log10(wave.reduce((s,v)=>s+v*v,0)/wave.length+1e-10),now=performance.now();
     $('lv').value=level;
     if(cap)listen(db,fine,hz,now);
-    else if(level>FLOOR&&level>env+6&&now-last>GAP)cap={t:now,pk:null,n:0,ok:0,first:0,end:0};
+    else if(ring)follow(db,fine,level,now);
+    else if(level>FLOOR&&level>env+6)cap={t:now,pk:null,n:0,ok:0,first:0,end:0};
     env=env*0.9+level*0.1;
   },50);
   $('mic').textContent='聞いてる…(押すと止める)';$('mic').className='on';say('聞いてる。');
@@ -96,10 +99,21 @@ function listen(db,fine,hz,now){
   }
   cap.n++;if(holds(db,cap.pk))cap.ok++;
   cap.end=power(db,cap.pk);
-  if(dt<2000)return;
+  if(dt>=600&&cap.ok/cap.n<0.5){cap=null;say('鐘ではないと判断した。');return}
+  if(dt<1600)return;
   const drop=cap.first-cap.end,bell=cap.ok/cap.n>=0.85&&drop>0.5&&drop<30;
-  if(bell){last=cap.t;add();say('鐘を数えた。')}else say('鐘ではないと判断した。');
+  if(bell){ring={pk:cap.pk,hist:[],last:cap.t,lost:0};add();say('鐘を数えた。')}else say('鐘ではないと判断した。');
   cap=null;
+}
+function follow(db,fine,level,now){
+  fine.getFloatFrequencyData(db);
+  const v=ring.pk.map(i=>Math.max(db[i-1],db[i],db[i+1]));
+  // 直前0.4秒の一番小さい所から3dB以上上がった柱の数
+  const up=v.filter((x,k)=>ring.hist.length&&x-Math.min(...ring.hist.map(h=>h[k]))>=3&&x-floorAt(db,ring.pk[k])>12).length;
+  ring.hist.push(v);if(ring.hist.length>8)ring.hist.shift();
+  if(level>FLOOR&&up>=Math.min(2,ring.pk.length)&&now-ring.last>1000){ring.last=now;ring.hist=[];add();say('鐘を数えた。')}
+  ring.lost=holds(db,ring.pk)?0:ring.lost+1;
+  if(ring.lost>10)ring=null;
 }
 $('tap').onclick=add;
 $('undo').onclick=()=>{if(S.c>0)S.c--;draw()};
