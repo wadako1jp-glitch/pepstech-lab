@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鐘カウンター</title>
+<meta name="claude:search" content="マイクで聞いて鐘の音を自動で数えるカウンター。同じ高さで長く響く音だけを数え、画面をタップして手でも数えられる。暗い画面に大きな数字の数取器。">
+<style>
+html,body{margin:0;background:#0d0d10;color:#f2ead8;font-family:sans-serif}
+main{max-width:480px;margin:0 auto;padding:12px 16px 32px}
+button{font:inherit;color:inherit;border-radius:12px;border:1px solid #444;background:#17171c;padding:14px;touch-action:manipulation}
+#tap{width:100%;border:0;background:none;padding:16px 0;user-select:none;-webkit-user-select:none}
+#n{display:block;font-size:min(36vw,180px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.row{display:flex;gap:10px;margin:10px 0}.row button{flex:1}
+.on{background:#6b4e16;border-color:#d9a441}
+#msg{min-height:3em;color:#d9c995}
+meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9ad8f}
+</style>
+</head>
+<body>
+<main>
+<button id="tap" type="button"><span id="n">0</span>タップでも数えられる</button>
+<div class="row"><button id="undo" type="button">1回戻す</button><button id="reset" type="button">カウントを0に</button></div>
+<div class="row"><button id="mic" type="button">鐘を聞いて数える</button></div>
+<meter id="lv" min="-80" max="0" value="-80"></meter>
+<p id="msg" role="status">2秒以上、同じ高さで響く音だけ数える。</p>
+<label>一度数えたら休む時間 <span id="gapv"></span><input id="gap" type="range" min="2" max="20" step="1" value="6"></label>
+<label>拾う音の大きさ(これ以上) <span id="minv"></span><input id="min" type="range" min="-70" max="-10" step="1" value="-45"></label>
+</main>
+<script>
+// 周りより突き出た周波数(響きの柱)を強い順に最大4本探す。80Hz〜4kHz
+function peaks(db,hz){
+  const out=[];
+  for(let i=Math.ceil(80/hz);i<4000/hz;i++){
+    if(!(db[i]>db[i-1]&&db[i]>=db[i+1]&&db[i]>-90))continue;
+    if(db[i]-floorAt(db,i)>18)out.push(i);
+  }
+  return out.sort((a,b)=>db[b]-db[a]).slice(0,4);
+}
+function floorAt(db,i){
+  const a=Array.from(db.slice(Math.max(0,i-20),i+21)).sort((x,y)=>x-y);
+  return a[a.length>>1];
+}
+// 最初の響きの柱が、同じ高さのまま残っているか
+function holds(db,pk){
+  const alive=pk.filter(i=>{const v=Math.max(db[i-1],db[i],db[i+1]);return v-floorAt(db,i)>12}).length;
+  return alive>=Math.min(2,pk.length);
+}
+const power=(db,pk)=>10*Math.log10(pk.reduce((s,i)=>s+Math.pow(10,Math.max(db[i-1],db[i],db[i+1])/10),0)+1e-12);
+
+const $=id=>document.getElementById(id);
+let S={c:0,gap:6,min:-45};
+try{S.c=parseInt(localStorage.getItem('count'),10)||0;Object.assign(S,JSON.parse(localStorage.getItem('bell2')||'{}'))}catch(e){}
+let stream,ctx,timer,cap=null,last=-1e9,env=0,armed=0;
+const say=t=>$('msg').textContent=t;
+function draw(){
+  $('n').textContent=S.c;$('gapv').textContent=S.gap+'秒';$('minv').textContent=S.min+'dB';
+  try{localStorage.setItem('count',S.c);localStorage.setItem('bell2',JSON.stringify({gap:S.gap,min:S.min}))}catch(e){}
+}
+const add=()=>{S.c++;draw();if(navigator.vibrate)navigator.vibrate(30)};
+function stop(){
+  clearInterval(timer);timer=0;cap=null;
+  if(stream)stream.getTracks().forEach(t=>t.stop());
+  if(ctx)ctx.close();
+  stream=ctx=null;$('mic').textContent='鐘を聞いて数える';$('mic').className='';$('lv').value=-80;
+}
+async function start(){
+  say('マイクの許可を待ってる。');
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+  }catch(e){say('マイクが使えない。ブラウザの設定で許可してから、もう一度押して。タップは使える。');return}
+  ctx=new AudioContext();await ctx.resume();
+  const src=ctx.createMediaStreamSource(stream),an=ctx.createAnalyser(),fine=ctx.createAnalyser();
+  an.fftSize=2048;fine.fftSize=8192;fine.smoothingTimeConstant=0;
+  src.connect(an);src.connect(fine);
+  const wave=new Float32Array(2048),db=new Float32Array(fine.frequencyBinCount),hz=ctx.sampleRate/8192;
+  env=0;
+  timer=setInterval(()=>{
+    an.getFloatTimeDomainData(wave);
+    const level=10*Math.log10(wave.reduce((s,v)=>s+v*v,0)/wave.length+1e-10),now=performance.now();
+    $('lv').value=level;
+    if(cap)listen(db,fine,hz,now);
+    else if(level>S.min&&level>env+6&&now-last>S.gap*1000)cap={t:now,pk:null,n:0,ok:0,first:0,end:0};
+    env=env*0.9+level*0.1;
+  },50);
+  $('mic').textContent='聞いてる…(押すと止める)';$('mic').className='on';say('聞いてる。');
+}
+function listen(db,fine,hz,now){
+  const dt=now-cap.t;
+  if(dt<250)return;
+  fine.getFloatFrequencyData(db);
+  if(!cap.pk){
+    cap.pk=peaks(db,hz);
+    if(!cap.pk.length){cap=null;say('響きがないので無視した。');return}
+    cap.first=power(db,cap.pk);return;
+  }
+  cap.n++;if(holds(db,cap.pk))cap.ok++;
+  cap.end=power(db,cap.pk);
+  if(dt<2000)return;
+  const drop=cap.first-cap.end,bell=cap.ok/cap.n>=0.85&&drop>0.5&&drop<30;
+  if(bell){last=cap.t;add();say('鐘を数えた。')}else say('鐘ではないと判断した。');
+  cap=null;
+}
+$('tap').onclick=add;
+$('undo').onclick=()=>{if(S.c>0)S.c--;draw()};
+$('reset').onclick=()=>{
+  if(armed){clearTimeout(armed);armed=0;S.c=0;$('reset').textContent='カウントを0に';draw();return}
+  $('reset').textContent='もう一回押すと0に';
+  armed=setTimeout(()=>{armed=0;$('reset').textContent='カウントを0に'},3000);
+};
+$('mic').onclick=()=>timer?(stop(),say('止めた。')):start();
+for(const k of ['gap','min']){$(k).value=S[k];$(k).oninput=e=>{S[k]=+e.target.value;draw()}}
+draw();
+</script>
+</body>
+</html>
