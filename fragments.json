@@ -1,47 +1,47 @@
 {
- "generated_at": "2027-01-01T03:49:59+09:00",
+ "generated_at": "2027-01-01T09:43:05+09:00",
  "items": [
+  {
+   "tag": "WIKI",
+   "title": "ピーター・フォンダ",
+   "body": "ピーター・フォンダ は、アメリカ合衆国ニューヨーク州出身の俳優。父は名優ヘンリー・フォンダ、姉は女優ジェーン・フォンダであり、芸能一家で育つ。娘のブリジット・フォンダも女優として活躍…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%80"
+  },
+  {
+   "tag": "HN",
+   "title": "Mating calls of black drum fish might be the source of Tampa’s thumpi…",
+   "body": "38ポイント / コメント10件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51105134"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "霧雨。最高14.6℃ / 最低1.1℃。いまは4.7℃。",
+   "body": "霧雨。最高14.6℃ / 最低1.4℃。いまは7.7℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
-   "tag": "HN",
-   "title": "JD.com to train 100k engineers to run robots remotely",
-   "body": "81ポイント / コメント80件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51119503"
-  },
-  {
    "tag": "WIKI",
-   "title": "新川 (香川県)",
-   "body": "新川（しんかわ）は、香川県木田郡三木町から高松市東部を流れる新川水系の本流で、二級河川。",
+   "title": "ジョセフソン効果",
+   "body": "ジョセフソン効果 は、弱く結合した2つの超伝導体の間に、超伝導電子対のトンネル効果によって超伝導電流が流れる現象である。1962年に、当時ケンブリッジ大学の大学院生だったブライアン・…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D_(%E9%A6%99%E5%B7%9D%E7%9C%8C)"
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%82%BB%E3%83%95%E3%82%BD%E3%83%B3%E5%8A%B9%E6%9E%9C"
   },
   {
    "tag": "HN",
-   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a V…",
-   "body": "74ポイント / コメント51件。",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of …",
+   "body": "104ポイント / コメント69件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51103500"
-  },
-  {
-   "tag": "WIKI",
-   "title": "アリスター・カミング",
-   "body": "アリスター・ヘンリー・カミング はカナダの言語学者、トロント大学の名誉教授。1980年代の第二言語での作文プロセスの初期の研究、第一言語から第二言語へのライティングスキルの移行の確立…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%AB%E3%83%9F%E3%83%B3%E3%82%B0"
+   "url": "https://news.ycombinator.com/item?id=51139415"
   },
   {
    "tag": "HN",
-   "title": "Tell HN: Happy New Year",
-   "body": "526ポイント / コメント195件。",
+   "title": "What Do People Do All Day?",
+   "body": "25ポイント / コメント3件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51130763"
+   "url": "https://news.ycombinator.com/item?id=51140369"
   }
  ]
 }
