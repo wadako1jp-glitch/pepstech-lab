@@ -14,7 +14,7 @@ button{font:inherit;color:inherit;border-radius:12px;border:1px solid #444;backg
 .row{display:flex;gap:10px;margin:10px 0}.row button{flex:1}
 .on{background:#6b4e16;border-color:#d9a441}
 #msg{min-height:3em;color:#d9c995}
-#tip{min-height:4.5em;color:#b9ad8f;border-left:3px solid #6b4e16;padding-left:12px}#tip:empty{visibility:hidden}meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9ad8f}
+#tip{white-space:pre-line;line-height:1.7;min-height:4.5em;color:#b9ad8f;border-left:3px solid #6b4e16;padding-left:12px}#tip:empty{visibility:hidden}meter{width:100%}input{width:100%}label{display:block;margin-top:14px;color:#b9ad8f}
 </style>
 </head>
 <body>
@@ -56,24 +56,23 @@ let S={c:0};
 try{S.c=parseInt(localStorage.getItem('count'),10)||0;}catch(e){}
 let stream,ctx,timer,cap=null,env=0,armed=0;
 const say=t=>$('msg').textContent=t;
-// 鐘と判断しなかった時の余計な話。15秒は同じ話を出しておく
+// 鐘と判断しなかった時の余計な話。30秒は同じ話を出しておく
 const TIPS=[
-  '煩悩の根は「三毒」。貪(とん・むさぼり)、瞋(じん・いかり)、癡(ち・おろかさ)の三つ。',
-  '百八の数え方の一つは「九十八結+十纏(じってん)」。『大智度論』巻七などに見える。',
-  '九十八結は、欲界・色界・無色界の三界にわたる見惑88と修惑10を合わせたもの。',
-  '九十八随眠のもとは十の煩悩。貪・瞋・無明・慢・疑と、有身見・辺執見・邪見・見取・戒禁取の五つの見方。',
-  '十纏は、無慚・無愧・嫉・慳・悔・眠・掉挙(じょうこ)・惛沈(こんじん)・忿・覆の十。',
-  '別の数え方:六根6×好・悪・平3×浄・染2×過去・現在・未来3=108。',
-  '六根は眼・耳・鼻・舌・身・意。鐘を聞く耳もその一つ。',
-  'さらに別の数え方:六根の好・悪・平(18)と苦・楽・捨(18)を足し、三世を掛けて108。',
-  '『禅苑清規』の「百八声」は、緩やかに18回、急に18回を3度くり返す打ち方。',
-  '除夜の鐘は、107回を大晦日に、最後の1回を年明けに撞く習わしがある。',
-  '戦時中は金属供出で、多くのお寺の鐘が姿を消した。'
+  '108の理由 その①\n仏教書『大智度論』(インドの僧・龍樹の作と伝わる)は、「九十八結」と「十纏」を足して百八の煩悩とした。\n結は心を迷いに縛りつけるもの、纏は心にまとわりついて表に出るもの。根っこの迷いと表の迷いを両方数える考え方。',
+  '「九十八結」とは\nむさぼり、怒り、おごり、疑いなどの迷いを、どの世界で起こるか(欲界・色界・無色界の三界)と、どう断つか(道理を知れば消える88、修行を重ねて消える10)で細かく分けた数。',
+  '「十纏」とは\n恥じない(無慚・無愧)、ねたむ(嫉)、物惜しみ(慳)、悔い(悔)、眠気(眠)、浮つき(掉挙)、沈み込み(惛沈)、怒り(忿)、隠し立て(覆)の十。心が乱れて表に出る姿を数えたもの。',
+  '108の理由 その②\n中国・唐の天台僧、湛然の『止観輔行伝弘決』などに、六根から数える説がある。\n六根は、眼・耳・鼻・舌・身・意という感じ取る六つの入口。迷いはこの入口から起こる、という考え方で分けていく。',
+  '六根の掛け算\n六つの入口ごとに、感じ方が好(快い)・悪(不快)・平(どちらでもない)の3通り。それが浄(きれい)か染(けがれ)の2通り。さらに過去・現在・未来の3つにわたる。\n6×3×2×3=108。',
+  '六根の掛け算、もう一つの形\n好・悪・平で18通り、受け取り方の苦(つらい)・楽(心地よい)・捨(どちらでもない)で18通り。合わせた36が過去・現在・未来に続くので、36×3=108。',
+  '煩悩の根は「三毒」\n仏教では、数ある煩悩のもとを三つにまとめる。貪(とん)はむさぼり、瞋(じん)は怒り、癡(ち)は物事の道理がわからないこと。毒のように心をむしばむ、という考え方。',
+  '鐘の打ち方\n中国・宋の時代の禅寺の決まりを記した『禅苑清規』に「百八声」とある。ゆっくり18回、速く18回を一組にして、3回くり返すと108になる。',
+  '除夜の鐘は、107回を大晦日のうちに撞き、最後の1回を年が明けてから撞く習わしがある。',
+  '戦時中は武器の材料にする金属の供出で、多くのお寺が鐘を手放した。'
 ];
 let tipAt=-1e9,tipNo=Math.floor(Math.random()*TIPS.length);
 function tip(){
-  if(performance.now()-tipAt<15000)return;
-  tipAt=performance.now();$('tip').textContent='豆知識:'+TIPS[tipNo++%TIPS.length];
+  if(performance.now()-tipAt<30000)return;
+  tipAt=performance.now();$('tip').textContent='豆知識 '+TIPS[tipNo++%TIPS.length];
 }
 const skip=t=>{say(t);tip()};
 function draw(){
