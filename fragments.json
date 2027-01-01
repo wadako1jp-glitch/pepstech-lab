@@ -1,47 +1,47 @@
 {
- "generated_at": "2027-01-01T17:27:07+09:00",
+ "generated_at": "2027-01-02T02:29:39+09:00",
  "items": [
+  {
+   "tag": "WIKI",
+   "title": "銀箔",
+   "body": "銀箔（ぎんぱく、古くはぎんばくとも）は、銀を金槌で叩いてごく薄く伸ばし、箔状態にしたもの。金箔同様に、物体表面に貼り付ける目的で作られる。",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E7%AE%94"
+  },
+  {
+   "tag": "WIKI",
+   "title": "24時間テレビ44 愛は地球を救う",
+   "body": "『24時間テレビ44「愛は地球を救う」想い〜世界は、きっと変わる。』（24じかんテレビ44「あいはちきゅうをすくう」おもい〜せかいは、きっとかわる。）は、日本テレビにて2021年8月…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/24%E6%99%82%E9%96%93%E3%83%86%E3%83%AC%E3%83%9344_%E6%84%9B%E3%81%AF%E5%9C%B0%E7%90%83%E3%82%92%E6%95%91%E3%81%86"
+  },
+  {
+   "tag": "HN",
+   "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+   "body": "31ポイント / コメント9件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51118325"
+  },
+  {
+   "tag": "HN",
+   "title": "Rambling About Solar Flux Cycles",
+   "body": "3ポイント / コメント0件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51148597"
+  },
+  {
+   "tag": "HN",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "body": "326ポイント / コメント213件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51145835"
+  },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "霧雨。最高14.6℃ / 最低1.5℃。いまは5.0℃。",
+   "body": "快晴。最高9.0℃ / 最低-0.4℃。いまは0.6℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
-  },
-  {
-   "tag": "HN",
-   "title": "FreeBSD Is Ready for 2038",
-   "body": "47ポイント / コメント34件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51132961"
-  },
-  {
-   "tag": "WIKI",
-   "title": "ベンタロン遺跡",
-   "body": "ベンタロン遺跡（Ventarrón）は、ペルー北部チクラーヨの郊外にある約5000～4000年前のプレ・インカの寺院跡。モチェ文化のシパンからは約20kmの所に位置する。遺跡の大きさ…",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E3%82%BF%E3%83%AD%E3%83%B3%E9%81%BA%E8%B7%A1"
-  },
-  {
-   "tag": "HN",
-   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississi…",
-   "body": "91ポイント / コメント18件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51143406"
-  },
-  {
-   "tag": "WIKI",
-   "title": "鳴弦の儀",
-   "body": "鳴弦の儀（めいげんのぎ）は、弓を使用した日本の儀礼のひとつ。弦打の儀（つるうちのぎ）とも呼ばれる。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E5%BC%A6%E3%81%AE%E5%84%80"
-  },
-  {
-   "tag": "HN",
-   "title": "Squid reveal a different evolutionary route to complex nervous systems",
-   "body": "80ポイント / コメント7件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51139122"
   }
  ]
 }
