@@ -1,47 +1,47 @@
 {
- "generated_at": "2027-01-02T15:31:57+09:00",
+ "generated_at": "2027-01-02T23:34:49+09:00",
  "items": [
   {
-   "tag": "HN",
-   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-   "body": "207ポイント / コメント68件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51151577"
-  },
-  {
-   "tag": "HN",
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "body": "199ポイント / コメント32件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51152038"
-  },
-  {
    "tag": "WIKI",
-   "title": "メキシコシティ地下鉄",
-   "body": "メキシコシティ地下鉄（メキシコシティちかてつ）はメキシコの首都メキシコシティの大部分をカバーする公共交通機関である。同地下鉄は世界で初めて各駅にシンボルを設けたことで知られる。また、…",
+   "title": "ハリガネムシ",
+   "body": "ハリガネムシ（針金虫）とは、類線形動物門ハリガネムシ綱（線形虫綱）ハリガネムシ目に属する生物の総称。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%AD%E3%82%B7%E3%82%B3%E3%82%B7%E3%83%86%E3%82%A3%E5%9C%B0%E4%B8%8B%E9%89%84"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%82%AC%E3%83%8D%E3%83%A0%E3%82%B7"
+  },
+  {
+   "tag": "HN",
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "body": "223ポイント / コメント495件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51144935"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "快晴。最高9.5℃ / 最低-0.8℃。いまは8.8℃。",
+   "body": "晴れ。最高9.9℃ / 最低-0.8℃。いまは3.3℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "WIKI",
-   "title": "ネイローネ",
-   "body": "ネイローネ(イタリア語: Neirone)は、イタリア共和国リグーリア州ジェノヴァ県にある、人口約900人の基礎自治体（コムーネ）。",
+   "title": "ヴェシエゴンスク",
+   "body": "ヴェシエゴンスク は、ロシアのトヴェリ州にある町。人口は6,330人（2021年）。州都トヴェリから北東へ250km。町はモロガ低地にあり、モロガ川の右岸に建っている。ヴォルガ川を堰…",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%A4%E3%83%AD%E3%83%BC%E3%83%8D"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%82%B7%E3%82%A8%E3%82%B4%E3%83%B3%E3%82%B9%E3%82%AF"
   },
   {
    "tag": "HN",
    "title": "3D printing: How we print our own server parts",
-   "body": "27ポイント / コメント13件。",
+   "body": "210ポイント / コメント97件。",
    "src": "news.ycombinator.com",
    "url": "https://news.ycombinator.com/item?id=51122560"
+  },
+  {
+   "tag": "HN",
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "body": "253ポイント / コメント84件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51156201"
   }
  ]
 }
