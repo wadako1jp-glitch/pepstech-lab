@@ -1,47 +1,47 @@
 {
- "generated_at": "2027-01-02T23:34:49+09:00",
+ "generated_at": "2027-01-03T05:04:24+09:00",
  "items": [
   {
-   "tag": "WIKI",
-   "title": "ハリガネムシ",
-   "body": "ハリガネムシ（針金虫）とは、類線形動物門ハリガネムシ綱（線形虫綱）ハリガネムシ目に属する生物の総称。",
-   "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AA%E3%82%AC%E3%83%8D%E3%83%A0%E3%82%B7"
+   "tag": "HN",
+   "title": "Retransmission – A fork of the Transmission BitTorrent client",
+   "body": "36ポイント / コメント12件。",
+   "src": "news.ycombinator.com",
+   "url": "https://news.ycombinator.com/item?id=51155449"
   },
   {
    "tag": "HN",
-   "title": "Ask HN: What hidden gems did you ship in 2026?",
-   "body": "223ポイント / コメント495件。",
+   "title": "Show HN: I built my ideal keyboard",
+   "body": "24ポイント / コメント3件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51144935"
+   "url": "https://news.ycombinator.com/item?id=51125780"
   },
   {
    "tag": "天気",
    "title": "東京 きょう",
-   "body": "晴れ。最高9.9℃ / 最低-0.8℃。いまは3.3℃。",
+   "body": "快晴。最高7.6℃ / 最低0.8℃。いまは1.9℃。",
    "src": "open-meteo.com",
    "url": "https://open-meteo.com/"
   },
   {
    "tag": "WIKI",
-   "title": "ヴェシエゴンスク",
-   "body": "ヴェシエゴンスク は、ロシアのトヴェリ州にある町。人口は6,330人（2021年）。州都トヴェリから北東へ250km。町はモロガ低地にあり、モロガ川の右岸に建っている。ヴォルガ川を堰…",
+   "title": "ルカ・ガーザ",
+   "body": "ルカ・ハドソン・ガーザ は、アメリカ合衆国・ワシントンD.C.出身のプロバスケットボール選手。NBAのボストン・セルティックスに所属している。ポジションはセンター。",
    "src": "ja.wikipedia.org",
-   "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A7%E3%82%B7%E3%82%A8%E3%82%B4%E3%83%B3%E3%82%B9%E3%82%AF"
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%82%AB%E3%83%BB%E3%82%AC%E3%83%BC%E3%82%B6"
   },
   {
    "tag": "HN",
-   "title": "3D printing: How we print our own server parts",
-   "body": "210ポイント / コメント97件。",
+   "title": "Teaching novice computing and programming in the agentic AI era",
+   "body": "53ポイント / コメント56件。",
    "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51122560"
+   "url": "https://news.ycombinator.com/item?id=51159069"
   },
   {
-   "tag": "HN",
-   "title": "StarCraft Ghost Full Game Restored (Mostly)",
-   "body": "253ポイント / コメント84件。",
-   "src": "news.ycombinator.com",
-   "url": "https://news.ycombinator.com/item?id=51156201"
+   "tag": "WIKI",
+   "title": "ウェイバックマシン",
+   "body": "ウェイバックマシン は、インターネット上のWorld Wide Webやその他情報を扱うデジタルアーカイブ。アメリカ合衆国カリフォルニア州サンフランシスコにある非営利団体のインターネ…",
+   "src": "ja.wikipedia.org",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%90%E3%83%83%E3%82%AF%E3%83%9E%E3%82%B7%E3%83%B3"
   }
  ]
 }
